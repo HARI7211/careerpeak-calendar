@@ -482,6 +482,31 @@
    "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한"
   },
   {
+   "id": "KCL-board-2026-12-03-86923",
+   "org": "한국건설생활환경시험연구원",
+   "org_short": "KCL",
+   "group": "전문연구소·시험기관·국방",
+   "title": "한국건설생활환경시험연구원 일반계약직 모집(전북,충남,경기) - 12월 09일 접수마감",
+   "category": "비정규·기타",
+   "job_types": [
+    "기술"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-03",
+   "end": "2026-12-09",
+   "status": "접수 중",
+   "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=86923",
+   "source": "board",
+   "degree_note": "전북센터(전주) 기계·금속 시험업무 지원 학사 이상(자연과학·이공계), 생활용품센터(충남 서산) KC 검사 지원 전문학사 이상(전공 무관), 자동차환경평가센터(경기 수원) 내외장재 신뢰성 평가 지원 학사 이상(이공계), 계약 1년, 2027년 2월 졸업예정자까지, 이메일 접수 12-09 24:00까지",
+   "evidence": "공고문 jpg 모집부문 및 자격요건·원서접수(접수기간), 게시판 등록 12-03",
+   "checked_by": "claude",
+   "checked_at": "2026-12-04T09:17:33+09:00"
+  },
+  {
    "id": "NRF-alio307404",
    "org": "한국연구재단",
    "org_short": "NRF",
@@ -632,6 +657,31 @@
    "checked_at": "2026-12-02T09:08:52+09:00"
   },
   {
+   "id": "KINS-alio307771",
+   "org": "한국원자력안전기술원",
+   "org_short": "KINS",
+   "group": "원자력 안전",
+   "title": "한국원자력안전기술원 2027년 1차 청년인턴(장애) 공개채용 공고",
+   "category": "인턴·연수",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-11-30",
+   "end": "2026-12-15",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307771",
+   "source": "alio",
+   "degree_note": "장애인 제한 청년인턴(체험형) 경영지원 6명, 고졸 이상·전공 제한 없음(학사 재학생도 전일제 근무 가능하면 지원 가능), 15~34세, 대전 본원, 근무 5개월, 접수 12-15 12:00까지",
+   "evidence": "ALIO 상세(학력정보·고용형태), 첨부 공고문 PDF 1쪽 채용분야 표·응시자격, 직무기술서 PDF 학력",
+   "checked_by": "claude",
+   "checked_at": "2026-12-04T09:17:33+09:00"
+  },
+  {
    "id": "KISDI-alio307570",
    "org": "정보통신정책연구원",
    "org_short": "KISDI",
@@ -680,6 +730,59 @@
    "status": "접수 중",
    "checked_by": "claude",
    "checked_at": "2026-12-02T09:08:52+09:00"
+  },
+  {
+   "id": "KISTEP-alio307695",
+   "org": "한국과학기술기획평가원",
+   "org_short": "KISTEP",
+   "group": "사업발주·싱크탱크",
+   "title": "제2027-1회 한국과학기술기획평가원 정규직 공개채용",
+   "category": "정규직",
+   "job_types": [
+    "연구",
+    "행정"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-02",
+   "end": "2026-12-17",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307695",
+   "source": "alio",
+   "degree_note": "정규직 연구직 A-1 박사 3명, A-2 석사 이상 3명, 전문관리직Ⅱ 연구지원 B-1 석사 이상 1명(이공계·사회과학 전 분야), 기관경영 C-1(전산·정보보안) 학위 무관 1명, 충북 음성. 같은 공고의 공무직(기계·전기 시설관리, 보안경비, 환경미화 6명)은 캘린더 대상 밖. 접수 12-03~12-17 12:00(ALIO 공고 시작 12-02)",
+   "evidence": "ALIO 상세, 첨부 공고문 PDF 1~2쪽 채용분야·지원자격, 5. 접수기간",
+   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172458181",
+   "column_title": "기술사업화·기술기획 직무란? R&D 밖에서 연구 경력을 살리는 길",
+   "checked_by": "claude",
+   "checked_at": "2026-12-04T09:17:33+09:00"
+  },
+  {
+   "id": "KOPTI-board-2026-12-04-3494",
+   "org": "한국광기술원",
+   "org_short": "KOPTI",
+   "group": "전문연구소·시험기관·국방",
+   "title": "2026년 계약직 수시채용 공고",
+   "category": "비정규·기타",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-04",
+   "end": "2026-12-18",
+   "status": "접수 중",
+   "url": "https://www.kopti.re.kr/ko/Board/3494/detailView.do",
+   "source": "board",
+   "degree_note": "계약직 행정직 1명(C3-26-05 임원 수행기사·업무용 차량관리), 고졸 이상·전공 무관, 광주, 계약기간은 임원 재임 기간(약 2년), 접수 12-18 13:00까지(kopti.recruiter.co.kr)",
+   "evidence": "게시판 상세(접수기간 12-04~12-18 13:00), 본문 공고 이미지 1. 채용분야 및 인원 표·2. 응시자격·4. 접수방법",
+   "checked_by": "claude",
+   "checked_at": "2026-12-04T09:17:33+09:00"
   },
   {
    "id": "IBS-alio306890",
@@ -753,86 +856,8 @@
    "checked_at": "2026-11-18T09:49:35+09:00"
   }
  ],
- "pending": [
-  {
-   "id": "KINS-alio307771",
-   "org": "한국원자력안전기술원",
-   "org_short": "KINS",
-   "group": "원자력 안전",
-   "title": "한국원자력안전기술원 2027년 1차 청년인턴(장애) 공개채용 공고",
-   "category": "인턴·연수",
-   "job_types": [],
-   "degrees": null,
-   "start": "2026-11-30",
-   "end": "2026-12-15",
-   "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307771",
-   "source": "alio",
-   "reasons": [
-    "지원 학위 확인 필요",
-    "직군 제목에 없음"
-   ],
-   "found_at": "2026-12-04"
-  },
-  {
-   "id": "KISTEP-alio307695",
-   "org": "한국과학기술기획평가원",
-   "org_short": "KISTEP",
-   "group": "사업발주·싱크탱크",
-   "title": "제2027-1회 한국과학기술기획평가원 정규직 공개채용",
-   "category": "정규직",
-   "job_types": [],
-   "degrees": null,
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307695",
-   "source": "alio",
-   "reasons": [
-    "지원 학위 확인 필요",
-    "직군 제목에 없음"
-   ],
-   "found_at": "2026-12-03"
-  }
- ],
- "review_queue": [
-  {
-   "org_short": "KRISO",
-   "org": "선박해양플랜트연구소",
-   "group": "국책연구소",
-   "title": "2026년 하반기 정규직 및 무기계약직 채용계획 사전예고",
-   "board": "https://www.kriso.re.kr/board.es?mid=a10401000000&bid=0010",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-03"
-  },
-  {
-   "org_short": "KTL",
-   "org": "한국산업기술시험원",
-   "group": "전문연구소·시험기관·국방",
-   "title": "[조달청 재공고] 2027년 단체상해보험 가입",
-   "board": "https://www.ktl.re.kr/notice/notice_2/menu1/notice_announcement.do",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-04"
-  },
-  {
-   "org_short": "KTL",
-   "org": "한국산업기술시험원",
-   "group": "전문연구소·시험기관·국방",
-   "title": "[조달청 공고] 2027년도 한국산업기술시험원 사이버교육 위탁운영",
-   "board": "https://www.ktl.re.kr/notice/notice_2/menu1/notice_announcement.do",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-04"
-  },
-  {
-   "org_short": "KCL",
-   "org": "한국건설생활환경시험연구원",
-   "group": "전문연구소·시험기관·국방",
-   "title": "한국건설생활환경시험연구원 일반계약직 모집(전북,충남,경기) - 12월 09일 접수마감",
-   "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-04"
-  }
- ],
+ "pending": [],
+ "review_queue": [],
  "errors": [
   "KTR applyin: <urlopen error timed out>",
   "ADD applyin: <urlopen error timed out>",
