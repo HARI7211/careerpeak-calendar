@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-07T07:01:37+09:00",
+ "updated_at": "2026-12-07T11:38:00+09:00",
  "month": "2026-12",
  "note": "캘린더는 items만 띄운다. items = 클로드가 공고 원문으로 학위·직군을 확인해 공개한 것(checked_by 있음). pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글(확인 전). errors = 열리지 않은 출처(클로드가 다른 길로 확인). excluded = 클로드가 점검에서 뺀 공고(다시 수집하지 않음).",
  "items": [
@@ -201,26 +201,24 @@
    "checked_at": "2026-12-04T09:17:33+09:00"
   },
   {
-   "id": "KIMS-32",
+   "id": "KIMS-34",
    "org": "한국재료연구원",
    "org_short": "KIMS",
-   "title": "2026-5차 박사후연구원 채용",
-   "category": "박사후·연수연구원",
+   "title": "2026-5차 청년인턴 채용",
+   "category": "인턴·연수",
    "job_types": [
     "연구"
    ],
    "degrees": [
-    "박사"
+    "학사"
    ],
    "start": "2026-12-04",
    "end": "2026-12-15",
    "status": "접수 중",
-   "url": "https://kims.fairy.im/announcement/detail/32",
+   "url": "https://kims.fairy.im/announcement/detail/34",
    "source": "fairy",
-   "degree_note": "박사후연구원 19개 분야(서울·대전·창원), 임용예정일 기준 박사 취득(3개월 내 취득 예정 포함) 후 7년 이내. 접수 12-15 18:00까지",
-   "evidence": "공고문 PDF 1~2쪽 모집분야·응시자격, 6. 서류접수",
-   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172743137",
-   "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
+   "degree_note": "청년인턴(체험형) 30개 분야, 대학 재학·휴학·졸업(예정)자(만 15~34세), 대학원 재학·수료·졸업자와 취업자 응시 불가. 재학생 대상. 접수 12-15 18:00까지",
+   "evidence": "공고문 PDF 1~2쪽 모집분야·응시자격·응시제한, 7. 서류접수",
    "checked_by": "claude",
    "checked_at": "2026-12-07T09:01:39+09:00"
   },
@@ -249,24 +247,26 @@
    "checked_at": "2026-12-07T09:01:39+09:00"
   },
   {
-   "id": "KIMS-34",
+   "id": "KIMS-32",
    "org": "한국재료연구원",
    "org_short": "KIMS",
-   "title": "2026-5차 청년인턴 채용",
-   "category": "인턴·연수",
+   "title": "2026-5차 박사후연구원 채용",
+   "category": "박사후·연수연구원",
    "job_types": [
     "연구"
    ],
    "degrees": [
-    "학사"
+    "박사"
    ],
    "start": "2026-12-04",
    "end": "2026-12-15",
    "status": "접수 중",
-   "url": "https://kims.fairy.im/announcement/detail/34",
+   "url": "https://kims.fairy.im/announcement/detail/32",
    "source": "fairy",
-   "degree_note": "청년인턴(체험형) 30개 분야, 대학 재학·휴학·졸업(예정)자(만 15~34세), 대학원 재학·수료·졸업자와 취업자 응시 불가. 재학생 대상. 접수 12-15 18:00까지",
-   "evidence": "공고문 PDF 1~2쪽 모집분야·응시자격·응시제한, 7. 서류접수",
+   "degree_note": "박사후연구원 19개 분야(서울·대전·창원), 임용예정일 기준 박사 취득(3개월 내 취득 예정 포함) 후 7년 이내. 접수 12-15 18:00까지",
+   "evidence": "공고문 PDF 1~2쪽 모집분야·응시자격, 6. 서류접수",
+   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172743137",
+   "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
    "checked_by": "claude",
    "checked_at": "2026-12-07T09:01:39+09:00"
   },
