@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-08T06:47:27+09:00",
+ "updated_at": "2026-12-08T16:11:14+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -950,6 +950,26 @@
    "found_at": "2026-12-08"
   },
   {
+   "id": "IBS-alio307830",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-12회 의생명 및 화학 연구클러스터(분자활성 촉매반응 연구단) 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-08",
+   "end": "2026-12-23",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307830",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-08"
+  },
+  {
    "id": "IBS-alio307800",
    "org": "기초과학연구원",
    "org_short": "IBS",
@@ -968,26 +988,6 @@
    "reasons": [
     "지원 학위 확인 필요",
     "종류 분류 안 됨"
-   ],
-   "found_at": "2026-12-08"
-  },
-  {
-   "id": "IBS-alio307830",
-   "org": "기초과학연구원",
-   "org_short": "IBS",
-   "group": "국책연구소",
-   "title": "2026-12회 의생명 및 화학 연구클러스터(분자활성 촉매반응 연구단) 박사후연구원 채용 공고",
-   "category": "박사후·연수연구원",
-   "job_types": [],
-   "degrees": null,
-   "start": "2026-12-08",
-   "end": "2026-12-23",
-   "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307830",
-   "source": "alio",
-   "reasons": [
-    "지원 학위 확인 필요",
-    "직군 제목에 없음"
    ],
    "found_at": "2026-12-08"
   }
@@ -1028,12 +1028,29 @@
    "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
    "reason": "누리집 게시판 새 글",
    "found_at": "2026-12-08"
+  },
+  {
+   "org_short": "KTL",
+   "org": "한국산업기술시험원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "[자체입찰공고] 2027년 한국산업기술시험원 비정규직 공개채용 대행 용역  N  -->",
+   "board": "https://www.ktl.re.kr/notice/notice_2/menu1/notice_announcement.do",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-08"
+  },
+  {
+   "org_short": "KTL",
+   "org": "한국산업기술시험원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "[자체입찰공고] 안산 전기차 충전인프라 해외시험인증 종합지원센터소방  N  -->",
+   "board": "https://www.ktl.re.kr/notice/notice_2/menu1/notice_announcement.do",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-08"
   }
  ],
  "errors": [
   "KTR applyin: <urlopen error timed out>",
   "ADD applyin: <urlopen error timed out>",
-  "STEPI 게시판: <urlopen error [Errno -3] Temporary failure in name resolution>",
   "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
  ],
  "excluded": [
