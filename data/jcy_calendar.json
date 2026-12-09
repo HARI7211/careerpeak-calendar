@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-09T06:56:02+09:00",
+ "updated_at": "2026-12-09T14:52:37+09:00",
  "month": "2026-12",
  "note": "캘린더는 items만 띄운다. items = 클로드가 공고 원문으로 학위·직군을 확인해 공개한 것(checked_by 있음). pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글(확인 전). errors = 열리지 않은 출처(클로드가 다른 길로 확인). excluded = 클로드가 점검에서 뺀 공고(다시 수집하지 않음).",
  "items": [
@@ -122,28 +122,6 @@
    "source": "fairy",
    "degree_note": "학력 무관. 육아휴직 대체 계약직(별정직) 행정 3명(사업관리·구매·재무·총무·기획·기술사업화 등), 천안 본원. 접수 12-04 18:00까지",
    "evidence": "공고 본문 이미지 1. 모집분야 및 응시자격 표(학위 「학력무관」)",
-   "checked_by": "claude",
-   "checked_at": "2026-11-27T10:47:47+09:00"
-  },
-  {
-   "id": "KISTI-30",
-   "org": "한국과학기술정보연구원",
-   "org_short": "KISTI",
-   "title": "2027년 1분기 청년인턴(체험형 인턴) 선발",
-   "category": "인턴·연수",
-   "job_types": [
-    "연구",
-    "기술",
-    "행정"
-   ],
-   "degrees": [],
-   "start": "2026-11-24",
-   "end": "2026-12-09",
-   "status": "접수 중",
-   "url": "https://kisti.fairy.im/announcement/detail/30",
-   "source": "fairy",
-   "degree_note": "성별·학력 제한 없음, 입사일 기준 15~34세 청년. 체험형 청년인턴 약 20개 분야(연구 보조·전산 자원 관리·사업 행정 지원 등, 원문에 직군 표기 없어 업무 내용으로 적음), 대전·서울. 접수 12-09 14:00까지",
-   "evidence": "첨부 공고문 PDF 1~2쪽 모집분야, 3쪽 지원자격",
    "checked_by": "claude",
    "checked_at": "2026-11-27T10:47:47+09:00"
   },
@@ -409,8 +387,7 @@
  ],
  "review_queue": [],
  "errors": [
-  "KARI: <urlopen error timed out>",
-  "KIMS 게시판: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  "KARI: <urlopen error timed out>"
  ],
  "excluded": []
 }
