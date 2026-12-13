@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-13T18:50:30+09:00",
+ "updated_at": "2026-12-14T06:47:15+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -620,7 +620,7 @@
    ],
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=87010",
    "source": "board",
    "degree_note": "전동화구동센터 자동차용 전기구동장치 성능·내구 평가 지원, 배터리2센터 자동차용 배터리 성능평가 지원(병역휴직 대체), 둘 다 경기 수원, 전문학사 이상(전기·전자·기계·자동차공학 등), 계약 1년, 2027년 2월 졸업자까지 지원 가능, 접수 12-13 24:00까지(이메일)",
@@ -645,7 +645,7 @@
    ],
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=87006",
    "source": "board",
    "degree_note": "인천경기센터(인천 남동구) 조달검사·KS심사, 이공계 학사 이상, 건축품질기술사 자격 필수(시험인증기관 경력 10년 이상 우대), 계약 1년(연장 가능), 접수 12-13 24:00까지(이메일)",
@@ -670,7 +670,7 @@
    ],
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=87003",
    "source": "board",
    "degree_note": "의료환경센터(인천 송도, 2027년 상반기 춘천 배치 예정) 의료기기 사용적합성 평가 과제 지원, 의공학·생명공학·산업공학 등 학사 이상, 계약 2026-12-31까지(연장 가능), 2027년 2월 졸업 예정자까지 지원 가능, 접수 12-13 24:00까지(이메일)",
@@ -695,7 +695,7 @@
    ],
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=86996",
    "source": "board",
    "degree_note": "의료인증센터(서울 서초) 의료기기 GMP 서류·현장 심사, 자연과학·공학·의학계열 학사 이상, 품질경영체제 인증심사원 등 자격·경력 요건 중 하나 필수, 계약 1년(연장 가능), 접수 12-13 24:00까지(이메일)",
@@ -1210,15 +1210,36 @@
    "checked_at": "2026-11-18T09:49:35+09:00"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "id": "IBS-alio307969",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-6회 광과학연구클러스터 별정직(고령직원, 체험형 청년인턴) 채용 공고",
+   "category": "인턴·연수",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-14",
+   "end": "2026-12-29",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307969",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-14"
+  }
+ ],
  "review_queue": [],
  "errors": [
   "KTR applyin: <urlopen error timed out>",
   "ADD applyin: <urlopen error timed out>",
+  "STEPI 게시판: <urlopen error [Errno -5] No address associated with hostname>",
   "KRISO 게시판: <urlopen error timed out>",
   "KRISO공지 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
-  "KICET 게시판: <urlopen error timed out>"
+  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
  ],
  "excluded": [
   {
