@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-15T06:47:22+09:00",
+ "updated_at": "2026-12-16T00:29:56+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -747,7 +747,7 @@
    ],
    "start": "2026-11-30",
    "end": "2026-12-15",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307771",
    "source": "alio",
    "degree_note": "장애인 제한 청년인턴(체험형) 경영지원 6명, 고졸 이상·전공 제한 없음(학사 재학생도 전일제 근무 가능하면 지원 가능), 15~34세, 대전 본원, 근무 5개월, 접수 12-15 12:00까지",
@@ -773,7 +773,7 @@
    ],
    "start": "2026-11-30",
    "end": "2026-12-15",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307616",
    "source": "alio",
    "degree_note": "체험형 청년인턴 16명(안전규제지원 14명 이공계, 경영지원 2명 인문상경), 학사 재학 이상(일부 분야 학사 졸업 이상), 만 34세 이하, 근무 5개월, 접수 12-15 12:00까지",
@@ -798,7 +798,7 @@
    ],
    "start": "2026-11-30",
    "end": "2026-12-15",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307570",
    "source": "alio",
    "degree_note": "계약직 위촉행정원 1명(휴직대체, 채용일~2027-07-31), 경제·경영·행정·법학 등 인문사회 전공 학사 이상, 접수 12-15 18:00까지",
@@ -1234,41 +1234,22 @@
  ],
  "pending": [
   {
-   "id": "KRISO-alio308062",
+   "id": "KRISO-alio308057",
    "org": "선박해양플랜트연구소",
    "org_short": "KRISO",
    "group": "국책연구소",
-   "title": "2026년 하반기 체험형 청년인턴(인턴행정원) 공개채용",
-   "category": "인턴·연수",
+   "title": "2026년 하반기 정규직(연구직, 기술직, 행정직) 및 무기계약직(관리원) 공개채용",
+   "category": "정규직",
    "job_types": [
+    "연구",
+    "기술",
     "행정"
    ],
    "degrees": null,
    "start": "2026-12-14",
    "end": "2026-12-28",
    "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308062",
-   "source": "alio",
-   "reasons": [
-    "지원 학위 확인 필요"
-   ],
-   "found_at": "2026-12-14"
-  },
-  {
-   "id": "KRISO-alio308061",
-   "org": "선박해양플랜트연구소",
-   "org_short": "KRISO",
-   "group": "국책연구소",
-   "title": "육아휴직 대체인력(계약직연구·행정원) 공개채용",
-   "category": "비정규·기타",
-   "job_types": [
-    "행정"
-   ],
-   "degrees": null,
-   "start": "2026-12-14",
-   "end": "2026-12-28",
-   "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308061",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308057",
    "source": "alio",
    "reasons": [
     "지원 학위 확인 필요"
@@ -1296,27 +1277,107 @@
    "found_at": "2026-12-14"
   },
   {
-   "id": "KRISO-alio308057",
+   "id": "KRISO-alio308061",
    "org": "선박해양플랜트연구소",
    "org_short": "KRISO",
    "group": "국책연구소",
-   "title": "2026년 하반기 정규직(연구직, 기술직, 행정직) 및 무기계약직(관리원) 공개채용",
-   "category": "정규직",
+   "title": "육아휴직 대체인력(계약직연구·행정원) 공개채용",
+   "category": "비정규·기타",
    "job_types": [
-    "연구",
-    "기술",
     "행정"
    ],
    "degrees": null,
    "start": "2026-12-14",
    "end": "2026-12-28",
    "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308057",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308061",
    "source": "alio",
    "reasons": [
     "지원 학위 확인 필요"
    ],
    "found_at": "2026-12-14"
+  },
+  {
+   "id": "KRISO-alio308062",
+   "org": "선박해양플랜트연구소",
+   "org_short": "KRISO",
+   "group": "국책연구소",
+   "title": "2026년 하반기 체험형 청년인턴(인턴행정원) 공개채용",
+   "category": "인턴·연수",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": null,
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308062",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요"
+   ],
+   "found_at": "2026-12-14"
+  },
+  {
+   "id": "NRF-alio308095",
+   "org": "한국연구재단",
+   "org_short": "NRF",
+   "group": "사업발주·싱크탱크",
+   "title": "한국연구재단 PM(ICT·융합연구단장) 초빙 재공고",
+   "category": "기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-15",
+   "end": "2026-12-29",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308095",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-16"
+  },
+  {
+   "id": "IBS-alio308085",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-8회 기초과학연구원 별정직 채용",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-15",
+   "end": "2026-12-30",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308085",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-16"
+  },
+  {
+   "id": "KISTEP-alio308098",
+   "org": "한국과학기술기획평가원",
+   "org_short": "KISTEP",
+   "group": "사업발주·싱크탱크",
+   "title": "한국과학기술기획평가원 글로벌기술전략본부 기술예측센터 육아휴직 대체인력 채용 공고",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-16",
+   "end": "2026-12-31",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308098",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-16"
   }
  ],
  "review_queue": [
@@ -1382,12 +1443,20 @@
    "board": "https://www.ktl.re.kr/notice/notice_2/menu1/notice_announcement.do",
    "reason": "누리집 게시판 새 글",
    "found_at": "2026-12-15"
+  },
+  {
+   "org_short": "KTL",
+   "org": "한국산업기술시험원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "[공고 제2026-1-0773호] 일체형 스마트수도미터 전과정 환경영향 평가LCA 용역",
+   "board": "https://www.ktl.re.kr/notice/notice_2/menu1/notice_announcement.do",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-16"
   }
  ],
  "errors": [
   "KTR applyin: <urlopen error timed out>",
   "ADD applyin: <urlopen error timed out>",
-  "STEPI 게시판: The read operation timed out",
   "KRISO 게시판: <urlopen error timed out>",
   "KRISO공지 게시판: <urlopen error timed out>",
   "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
