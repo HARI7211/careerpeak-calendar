@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-17T10:48:30+09:00",
+ "updated_at": "2026-12-17T11:51:11+09:00",
  "month": "2026-12",
  "note": "캘린더는 items만 띄운다. items = 클로드가 공고 원문으로 학위·직군을 확인해 공개한 것(checked_by 있음). pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글(확인 전). errors = 열리지 않은 출처(클로드가 다른 길로 확인). excluded = 클로드가 점검에서 뺀 공고(다시 수집하지 않음).",
  "items": [
@@ -269,51 +269,6 @@
    "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
    "checked_by": "claude",
    "checked_at": "2026-12-07T09:01:39+09:00"
-  },
-  {
-   "id": "KISTI-32",
-   "org": "한국과학기술정보연구원",
-   "org_short": "KISTI",
-   "title": "2026년 하반기 계약직(사무원) 채용",
-   "category": "비정규·기타",
-   "job_types": [
-    "행정"
-   ],
-   "degrees": [],
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "status": "접수 중",
-   "url": "https://kisti.fairy.im/announcement/detail/32",
-   "source": "fairy",
-   "degree_note": "학력 무관·전공 무관. 계약직 사무원 1명(디지털바이오컴퓨팅연구단 연구과제 행정·사무), 대전, 계약 1년(최대 2년)",
-   "evidence": "첨부 공고문 PDF 1쪽 모집분야, 직무기술서 PDF 지원자격(학력 무관)",
-   "checked_by": "claude",
-   "checked_at": "2026-12-04T09:17:33+09:00"
-  },
-  {
-   "id": "KISTI-31",
-   "org": "한국과학기술정보연구원",
-   "org_short": "KISTI",
-   "title": "2026년 하반기 계약직(연구원, 기술원) 채용",
-   "category": "비정규·기타",
-   "job_types": [
-    "연구",
-    "기술"
-   ],
-   "degrees": [
-    "학사",
-    "석사",
-    "박사"
-   ],
-   "start": "2026-12-02",
-   "end": "2026-12-17",
-   "status": "접수 중",
-   "url": "https://kisti.fairy.im/announcement/detail/31",
-   "source": "fairy",
-   "degree_note": "계약직 연구원 4개 분야(현안해결플랫폼·양자통신·양자컴퓨팅1은 박사, 양자컴퓨팅2는 석사 이상), 계약직 기술원(정보화전략센터·디지털바이오컴퓨팅연구단)은 석사 이상 또는 학사 취득 후 관련 경력 2년 이상. 2027년 2월 학위 취득 예정자 포함, 대전",
-   "evidence": "첨부 공고문 PDF 1~2쪽 모집분야, 5~7쪽 분야별 지원자격",
-   "checked_by": "claude",
-   "checked_at": "2026-12-04T09:17:33+09:00"
   },
   {
    "id": "KITECH-134",
