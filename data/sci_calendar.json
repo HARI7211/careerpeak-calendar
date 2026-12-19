@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T09:40:03+09:00",
+ "updated_at": "2026-12-19T10:44:33+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1112,7 +1112,486 @@
    "checked_at": "2026-11-09T15:03:29+09:00"
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "id": "IBS-alio307800",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-7회 기초과학연구원 반데르발스 양자 물질 연구단 연구직 채용 공고",
+   "category": "기타",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": null,
+   "start": "2026-12-08",
+   "end": "2026-12-23",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307800",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio307830",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-12회 의생명 및 화학 연구클러스터(분자활성 촉매반응 연구단) 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-08",
+   "end": "2026-12-23",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307830",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio307832",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-13회 의생명 및 화학 연구클러스터(첨단 반응동역학 연구단) 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-08",
+   "end": "2026-12-23",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307832",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio307952",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-13회 생명과학 연구클러스터 연구직 채용 공고",
+   "category": "기타",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": null,
+   "start": "2026-12-09",
+   "end": "2026-12-24",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307952",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "STEPI-alio307963",
+   "org": "과학기술정책연구원",
+   "org_short": "STEPI",
+   "group": "사업발주·싱크탱크",
+   "title": "과학기술정책연구원 5차 전문연구직/행정직(계약직)(재공고) 채용",
+   "category": "비정규·기타",
+   "job_types": [
+    "연구",
+    "행정"
+   ],
+   "degrees": null,
+   "start": "2026-12-09",
+   "end": "2026-12-24",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307963",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio306890",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-4 Recruitment Announcement for Senior Researcher Positions at the CTPU-CGA",
+   "category": "기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-11-16",
+   "end": "2026-12-27",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=306890",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio307657",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-3회 기하학 수리물리 연구단 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-11",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307657",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KRISO-alio308062",
+   "org": "선박해양플랜트연구소",
+   "org_short": "KRISO",
+   "group": "국책연구소",
+   "title": "2026년 하반기 체험형 청년인턴(인턴행정원) 공개채용",
+   "category": "인턴·연수",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": null,
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308062",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KRISO-alio308061",
+   "org": "선박해양플랜트연구소",
+   "org_short": "KRISO",
+   "group": "국책연구소",
+   "title": "육아휴직 대체인력(계약직연구·행정원) 공개채용",
+   "category": "비정규·기타",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": null,
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308061",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KRISO-alio308060",
+   "org": "선박해양플랜트연구소",
+   "org_short": "KRISO",
+   "group": "국책연구소",
+   "title": "2026년 하반기 비정규직(연수연구원, 계약직연구원) 공개채용",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308060",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KRISO-alio308057",
+   "org": "선박해양플랜트연구소",
+   "org_short": "KRISO",
+   "group": "국책연구소",
+   "title": "2026년 하반기 정규직(연구직, 기술직, 행정직) 및 무기계약직(관리원) 공개채용",
+   "category": "정규직",
+   "job_types": [
+    "연구",
+    "기술",
+    "행정"
+   ],
+   "degrees": null,
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308057",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "NRF-alio307835",
+   "org": "한국연구재단",
+   "org_short": "NRF",
+   "group": "사업발주·싱크탱크",
+   "title": "한국연구재단 PM(공공기술단장, 양자기술단장, 에너지·환경단장) 초빙 공고",
+   "category": "기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-04",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307835",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio307969",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-6회 광과학연구클러스터 별정직(고령직원, 체험형 청년인턴) 채용 공고",
+   "category": "인턴·연수",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-14",
+   "end": "2026-12-29",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307969",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "NRF-alio308095",
+   "org": "한국연구재단",
+   "org_short": "NRF",
+   "group": "사업발주·싱크탱크",
+   "title": "한국연구재단 PM(ICT·융합연구단장) 초빙 재공고",
+   "category": "기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-15",
+   "end": "2026-12-29",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308095",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio308085",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-8회 기초과학연구원 별정직 채용",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-15",
+   "end": "2026-12-30",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308085",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KISTEP-alio308113",
+   "org": "한국과학기술기획평가원",
+   "org_short": "KISTEP",
+   "group": "사업발주·싱크탱크",
+   "title": "재정투자분석본부 연구개발평가센터 육아휴직 대체인력 채용 공고",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-16",
+   "end": "2026-12-31",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308113",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KISTEP-alio308098",
+   "org": "한국과학기술기획평가원",
+   "org_short": "KISTEP",
+   "group": "사업발주·싱크탱크",
+   "title": "한국과학기술기획평가원 글로벌기술전략본부 기술예측센터 육아휴직 대체인력 채용 공고",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-16",
+   "end": "2026-12-31",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308098",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio308133",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2027-1회 기초과학연구원 별정직 장애인 제한경쟁 채용",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-17",
+   "end": "2027-01-03",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308133",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio308141",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-9회 기초과학연구원 원자제어 저차원 전자계 연구단 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-18",
+   "end": "2027-01-04",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308141",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio307864",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-1회 고심도 파동 이미징 연구단 연구직군 및 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": null,
+   "start": "2026-12-10",
+   "end": "2027-01-04",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307864",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KETEP-alio308166",
+   "org": "한국에너지기술평가원",
+   "org_short": "KETEP",
+   "group": "사업발주·싱크탱크",
+   "title": "2026년도 제4차 신규직원 채용 공고",
+   "category": "정규직",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-18",
+   "end": "2027-01-04",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308166",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio306766",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-2회 복소기하학 연구단 연구직 채용 공고",
+   "category": "기타",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": null,
+   "start": "2026-11-18",
+   "end": "2027-01-06",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=306766",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨"
+   ],
+   "found_at": "2026-12-19"
+  },
+  {
+   "id": "KETEP-alio308162",
+   "org": "한국에너지기술평가원",
+   "org_short": "KETEP",
+   "group": "사업발주·싱크탱크",
+   "title": "2026년도 제3차 에너지기술 R&D PD(Program Director) 초빙 공고",
+   "category": "기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-18",
+   "end": "2027-01-06",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308162",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-19"
+  }
+ ],
  "review_queue": [
   {
    "org_short": "KINS",
@@ -1143,13 +1622,11 @@
   }
  ],
  "errors": [
-  "ALIO: <urlopen error timed out>",
   "KTR applyin: <urlopen error timed out>",
   "ADD applyin: <urlopen error timed out>",
   "KRISO 게시판: <urlopen error timed out>",
   "KRISO공지 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error timed out>",
-  "KTC 게시판: HTTP Error 500: Internal Server Error"
+  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
  ],
  "excluded": [
   {
