@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T10:29:59+09:00",
+ "updated_at": "2026-12-21T06:59:16+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -979,7 +979,7 @@
    ],
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=87159",
    "source": "board",
    "degree_note": "과제계약직 3개 부서: 전남CCU센터(여수) 과제 기술자료·행정 지원 학사 이상, 우주항공드론센터(서울 서초, 2027 상반기 전남 고흥 배치 예정) 과제 업무·행정 지원 학사 이상, 에코자원순환센터(인천 송도) 재생 카본블랙 고무 성능평가 석사 이상. 계약 2027-12-31까지(연장 가능), 2027년 2월 졸업 예정자까지 지원 가능, 접수 12-20 24:00까지(이메일)",
@@ -1004,7 +1004,7 @@
    ],
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=87167",
    "source": "board",
    "degree_note": "의료인증센터(서울 서초) 의료기기 GMP 서류·현장 심사, 자연과학·공학·의학계열 학사 이상, 품질경영체제 인증심사원 등 자격·경력 요건 중 하나 필수, 계약 1년(연장 가능), 연봉 약 4,200만원, 접수 12-20 24:00까지(이메일)",
@@ -1114,24 +1114,22 @@
  ],
  "pending": [
   {
-   "id": "IBS-alio307800",
+   "id": "IBS-alio307832",
    "org": "기초과학연구원",
    "org_short": "IBS",
    "group": "국책연구소",
-   "title": "제2026-7회 기초과학연구원 반데르발스 양자 물질 연구단 연구직 채용 공고",
-   "category": "기타",
-   "job_types": [
-    "연구"
-   ],
+   "title": "2026-13회 의생명 및 화학 연구클러스터(첨단 반응동역학 연구단) 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [],
    "degrees": null,
    "start": "2026-12-08",
    "end": "2026-12-23",
    "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307800",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307832",
    "source": "alio",
    "reasons": [
     "지원 학위 확인 필요",
-    "종류 분류 안 됨"
+    "직군 제목에 없음"
    ],
    "found_at": "2026-12-19"
   },
@@ -1156,22 +1154,24 @@
    "found_at": "2026-12-19"
   },
   {
-   "id": "IBS-alio307832",
+   "id": "IBS-alio307800",
    "org": "기초과학연구원",
    "org_short": "IBS",
    "group": "국책연구소",
-   "title": "2026-13회 의생명 및 화학 연구클러스터(첨단 반응동역학 연구단) 박사후연구원 채용 공고",
-   "category": "박사후·연수연구원",
-   "job_types": [],
+   "title": "제2026-7회 기초과학연구원 반데르발스 양자 물질 연구단 연구직 채용 공고",
+   "category": "기타",
+   "job_types": [
+    "연구"
+   ],
    "degrees": null,
    "start": "2026-12-08",
    "end": "2026-12-23",
    "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307832",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307800",
    "source": "alio",
    "reasons": [
     "지원 학위 확인 필요",
-    "직군 제목에 없음"
+    "종류 분류 안 됨"
    ],
    "found_at": "2026-12-19"
   },
@@ -1547,6 +1547,28 @@
     "직군 제목에 없음"
    ],
    "found_at": "2026-12-19"
+  },
+  {
+   "id": "IBS-alio308174",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-10회 광과학연구클러스터(양자변환 연구단) 연구직 채용 공고",
+   "category": "기타",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": null,
+   "start": "2026-12-21",
+   "end": "2027-01-05",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308174",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨"
+   ],
+   "found_at": "2026-12-21"
   },
   {
    "id": "IBS-alio306766",
