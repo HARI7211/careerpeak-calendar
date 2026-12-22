@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T20:13:34+09:00",
+ "updated_at": "2026-12-22T20:17:35+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1913,28 +1913,6 @@
    "excluded_at": "2026-12-18T09:05:20+09:00"
   },
   {
-   "id": "KIRAMS-alio307414",
-   "org": "한국원자력의학원",
-   "org_short": "KIRAMS",
-   "title": "2027년도 상반기 전공의(인턴) 모집 공고",
-   "end": "2027-02-02",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307414",
-   "reason": "전공의(인턴) 모집, 의사면허 대상. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
-   "excluded_by": "claude",
-   "excluded_at": "2026-11-27"
-  },
-  {
-   "id": "ADD-13465",
-   "org": "국방과학연구소",
-   "org_short": "ADD",
-   "title": "국방과학연구소 인재풀 등록",
-   "end": "2030-12-31",
-   "url": "https://add.applyin.co.kr/jobs/13465",
-   "reason": "인재풀 상시 등록(~2030-12-31). 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
-   "excluded_by": "claude",
-   "excluded_at": "2026-11-09"
-  },
-  {
    "id": "IBS-rec137429",
    "org": "기초과학연구원",
    "org_short": "IBS",
@@ -2023,6 +2001,17 @@
    "excluded_at": "2026-12-22T20:15:29+09:00"
   },
   {
+   "id": "KIRAMS-alio307414",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "2027년도 상반기 전공의(인턴) 모집 공고",
+   "end": "2027-02-02",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=307414",
+   "reason": "전공의(인턴) 모집, 의사면허 대상. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-11-27"
+  },
+  {
    "id": "KIRAMS-rec135559",
    "org": "한국원자력의학원",
    "org_short": "KIRAMS",
@@ -2032,6 +2021,17 @@
    "reason": "전공의(인턴), 의사면허 대상. 의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
    "excluded_by": "claude",
    "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "ADD-13465",
+   "org": "국방과학연구소",
+   "org_short": "ADD",
+   "title": "국방과학연구소 인재풀 등록",
+   "end": "2030-12-31",
+   "url": "https://add.applyin.co.kr/jobs/13465",
+   "reason": "인재풀 상시 등록(~2030-12-31). 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-11-09"
   }
  ],
  "removed": [],
