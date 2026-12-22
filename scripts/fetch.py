@@ -60,6 +60,25 @@ def day(s):
     return s[:10] if s else None
 
 
+def source_failed(i, errors):
+    """그 공고의 출처가 이번 수집에서 열리지 않았는지."""
+    key = {"nst": "NST:", "alio": "ALIO:"}.get(i.get("source"), i["org_short"] + (" applyin:" if i.get("source") == "applyin" and i.get("group") else ":"))
+    return any(e.startswith(key) for e in errors)
+
+
+def keep_closing(i, today, errors):
+    """이번 수집 목록에 없는 공개 공고 가운데 이번 달 마감 공고를 남긴다. 남기지 않을 것은 None.
+    마감 당일(end == today)에 원문이 먼저 닫혀도 사라지지 않게 「마감」으로 남긴다(팀장 지시 2026-12-22).
+    마감 당일인데 출처가 열리지 않은 것이면 아직 접수 중일 수 있어 상태를 그대로 둔다."""
+    end = i.get("end")
+    if not end or end > today or end[:7] != today[:7]:
+        return None
+    keep = dict(i)
+    if end < today or not source_failed(i, errors):
+        keep["status"] = "마감"
+    return keep
+
+
 def main():
     orgs = {o["short"]: o["name"] for o in json.load(open(os.path.join(ROOT, "data/orgs.json"), encoding="utf-8"))["orgs"]}
     now = datetime.now(KST)
@@ -155,9 +174,8 @@ def main():
     # 이번 달에 마감된 공개 공고는 달이 바뀔 때까지 남긴다(위젯이 달력에 회색으로만 그림, 대표님 지시 2026-11-10)
     pub_ids = {i["id"] for i in pub}
     for i in published.values():
-        if i["id"] not in pub_ids and i.get("end") and i["end"] < today and i["end"][:7] == today[:7]:
-            keep = dict(i)
-            keep["status"] = "마감"
+        keep = keep_closing(i, today, errors) if i["id"] not in pub_ids else None
+        if keep:
             pub.append(keep)
     items = sorted(pub, key=lambda i: (i["end"] or "9999", i["org_short"]))
     pend.sort(key=lambda i: (i["end"] or "9999", i["org_short"]))

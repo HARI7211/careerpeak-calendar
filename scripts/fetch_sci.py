@@ -8,7 +8,7 @@
 """
 import json, os, re, time, urllib.request, urllib.parse, http.cookiejar, html
 from datetime import datetime, timedelta
-from fetch import KST, ROOT, category, job_types
+from fetch import KST, ROOT, category, job_types, keep_closing
 
 UA = {"User-Agent": "Mozilla/5.0"}  # 몇몇 기관은 이 값만 받는다(조회경로 정본 0-2)
 APPLYIN = {"KTR": "ktr", "ADD": "add"}
@@ -144,13 +144,12 @@ def main():
     for i in published.values():
         if i["id"] in pub_ids:
             continue
-        if i.get("end") and i["end"] < today:
-            if i["end"][:7] == today[:7]:
-                keep = dict(i)
-                keep["status"] = "마감"
-                pub.append(keep)
-        elif i.get("source") not in ("alio", "applyin"):
+        if i.get("source") not in ("alio", "applyin") and (not i.get("end") or i["end"] >= today):
             pub.append(i)
+            continue
+        keep = keep_closing(i, today, errors)
+        if keep:
+            pub.append(keep)
     pub.sort(key=lambda i: (i["end"] or "9999", i["org_short"]))
     pend.sort(key=lambda i: (i["end"] or "9999", i["org_short"]))
     excl = sorted((x for x in excluded.values() if not x.get("end") or x["end"] >= today), key=lambda i: (i.get("end") or "9999", i.get("org_short", "")))
