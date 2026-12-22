@@ -60,6 +60,15 @@ def day(s):
     return s[:10] if s else None
 
 
+def applyin_day(s):
+    """applyin 시각 → 한국 날짜. 시간대 표시가 없으면 이미 한국 시각이다(2026-12-22 KARI 공고문 「1.5. 18:00까지」와 목록 값 대조)."""
+    if not s:
+        return None
+    if s.endswith("Z"):
+        return datetime.fromisoformat(s[:-1].split(".")[0] + "+00:00").astimezone(KST).strftime("%Y-%m-%d")
+    return s[:10]
+
+
 def source_failed(i, errors):
     """그 공고의 출처가 이번 수집에서 열리지 않았는지."""
     key = {"nst": "NST:", "alio": "ALIO:"}.get(i.get("source"), i["org_short"] + (" applyin:" if i.get("source") == "applyin" and i.get("group") else ":"))
@@ -127,17 +136,15 @@ def main():
     except Exception as e:
         errors.append(f"NST: {e}")
     time.sleep(2)
-    # KARI (시각은 UTC → 한국 날짜)
+    # KARI
     try:
         for x in json.loads(get("https://kari.applyin.co.kr/jobs", accept="application/json"))["data"]:
             if (x.get("status") or {}).get("code") not in ("ing", "ready", "wait"):
                 continue
-            def kst(s):
-                return datetime.fromisoformat(s.replace("Z", "+00:00").split(".")[0] + "+00:00").astimezone(KST).strftime("%Y-%m-%d") if s else None
             t = x["title"].strip()
             items.append({"id": f"KARI-{x['id']}", "org": orgs.get("KARI", "한국항공우주연구원"), "org_short": "KARI", "title": t,
                           "category": category(t), "job_types": job_types(t), "degrees": None,
-                          "start": kst(x.get("start")), "end": kst(x.get("end")), "status": "접수 중" if x["status"]["code"] == "ing" else "접수 전",
+                          "start": applyin_day(x.get("start")), "end": applyin_day(x.get("end")), "status": "접수 중" if x["status"]["code"] == "ing" else "접수 전",
                           "url": f"https://kari.applyin.co.kr/jobs/{x['id']}", "source": "applyin"})
     except Exception as e:
         errors.append(f"KARI: {e}")

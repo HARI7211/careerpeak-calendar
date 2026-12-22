@@ -8,7 +8,7 @@
 """
 import json, os, re, time, urllib.request, urllib.parse, http.cookiejar, html
 from datetime import datetime, timedelta
-from fetch import KST, ROOT, category, job_types, keep_closing
+from fetch import KST, ROOT, applyin_day, category, job_types, keep_closing
 
 UA = {"User-Agent": "Mozilla/5.0"}  # 몇몇 기관은 이 값만 받는다(조회경로 정본 0-2)
 APPLYIN = {"KTR": "ktr", "ADD": "add"}
@@ -97,14 +97,12 @@ def main():
         errors.append(f"ALIO: {e}")
 
     # applyin
-    def kst(s):
-        return datetime.fromisoformat(s.replace("Z", "+00:00").split(".")[0] + "+00:00").astimezone(KST).strftime("%Y-%m-%d") if s else None
     for short, sub in APPLYIN.items():
         try:
             for x in json.loads(get(f"https://{sub}.applyin.co.kr/jobs", accept="application/json"))["data"]:
                 if (x.get("status") or {}).get("code") not in ("ing", "ready", "wait"):
                     continue
-                add(short, x["id"], x["title"].strip(), kst(x.get("start")), kst(x.get("end")),
+                add(short, x["id"], x["title"].strip(), applyin_day(x.get("start")), applyin_day(x.get("end")),
                     "접수 중" if x["status"]["code"] == "ing" else "접수 전", f"https://{sub}.applyin.co.kr/jobs/{x['id']}", "applyin")
         except Exception as e:
             errors.append(f"{short} applyin: {e}")
