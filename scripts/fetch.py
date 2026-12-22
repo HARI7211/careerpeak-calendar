@@ -10,13 +10,36 @@
 """
 import json, os, re, sys, time, urllib.request, html
 from datetime import datetime, timezone, timedelta
+from sources import active_titles, carry_pending, fail_since, load_seen, norm, phase, removed_log, scan_boards
 
 KST = timezone(timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {"User-Agent": "Mozilla/5.0 (careerpeak-calendar; +https://www.careerpeak.co.kr)"}
-FAIRY = {"kist": "KIST", "kbsi": "KBSI", "kasi": "KASI", "kribb": "KRIBB", "kisti": "KISTI", "kiom": "KIOM", "kitech": "KITECH", "etri": "ETRI", "nsr": "NSR", "kict": "KICT", "krri": "KRRI", "kriss": "KRISS", "kfri": "KFRI", "wikim": "WIKIM", "kigam": "KIGAM", "kimm": "KIMM", "kims": "KIMS", "kier": "KIER", "keri": "KERI", "krict": "KRICT", "kit": "KIT", "kaeri": "KAERI", "kfe": "KFE", "nigt": "NIGT"}
+FAIRY = {"kist": "KIST", "kbsi": "KBSI", "kasi": "KASI", "kribb": "KRIBB", "kisti": "KISTI", "kiom": "KIOM", "kitech": "KITECH", "etri": "ETRI", "nsr": "NSR", "kict": "KICT", "krri": "KRRI", "kriss": "KRISS", "kfri": "KFRI", "wikim": "WIKIM", "kigam": "KIGAM", "kimm": "KIMM", "kims": "KIMS", "kier": "KIER", "keri": "KERI", "krict": "KRICT", "kit": "KIT", "kaeri": "KAERI", "kfe": "KFE", "nigt": "NIGT", "nst": "NST"}  # nst = 국가과학기술연구회 본부
 NST_PREFIX = {"기초연": "KBSI", "ETRI": "ETRI", "한국원자력연구원": "KAERI", "원자력연": "KAERI", "생명연": "KRIBB", "지자연": "KIGAM", "건설연": "KICT", "녹색연": "NIGT", "국보연": "NSR", "화학연": "KRICT", "표준연": "KRISS", "KISTI": "KISTI", "전기연": "KERI", "재료연": "KIMS", "철도연": "KRRI", "김치연": "WIKIM", "한국생산기술연구원": "KITECH", "생기원": "KITECH", "한의학연": "KIOM", "식품연": "KFRI", "기계연": "KIMM", "에너지연": "KIER", "핵융합연": "KFE", "독성연": "KIT", "천문연": "KASI", "KIST": "KIST"}
-BOARDS = {"KRRI": "https://www.krri.re.kr/web/contents/krri030502.do", "KFRI": "https://kfri.re.kr/web/board/13/postList", "KIMS": "https://www.kims.re.kr/v17/bbx/board.php?bx_table=03_05", "KFE": "https://www.kfe.re.kr/board.es?mid=a10304010000&bid=0013", "NIGT": "https://www.nigt.re.kr/gtck/recruit.do", "KIER": "https://www.kier.re.kr/board?menuId=MENU00459"}
+# fairy에 안 올리고 누리집에만 올리는 공고(예: KIST 사무국장 초빙)를 잡으려고 게시판도 모두 본다. 「NST소관」은 소관 기관 공고가 모이는 곳이라 이중 확인용이다.
+BOARDS = {
+    "KIST": "https://kist.re.kr/ko/notice/employment-announcement.do",
+    "KASI": "https://www.kasi.re.kr/kor/post/recruitNotice",
+    "KRIBB": "https://www.kribb.re.kr/kor/sub03/sub03_01_01.jsp",
+    "KIOM": "https://kiom.re.kr/board.es?mid=a10503020000&bid=0038",
+    "ETRI": "https://www.etri.re.kr/kor/bbs/list.etri?b_board_id=ETRI39",
+    "KICT": "https://www.kict.re.kr/announcementRecruitWeb/getAnnouncementRecruitList.es?mid=a10513030000",
+    "KRISS": "https://www.kriss.re.kr/board.es?mid=a10502020000&bid=0006",
+    "WIKIM": "https://www.wikim.re.kr/board.es?mid=a10403020000&bid=0010",
+    "KIGAM": "https://www.kigam.re.kr/board.es?mid=a10705030000&bid=0029",
+    "KIMM": "https://www.kimm.re.kr/sub050301",
+    "KIMM기간제": "https://www.kimm.re.kr/sub050302",
+    "KAERI": "https://www.kaeri.re.kr/board?menuId=MENU00428",
+    "KRRI": "https://www.krri.re.kr/web/contents/krri030502.do",
+    "KFRI": "https://kfri.re.kr/web/board/13/postList",
+    "KIMS": "https://www.kims.re.kr/v17/bbx/board.php?bx_table=03_05",
+    "KFE": "https://www.kfe.re.kr/board.es?mid=a10304010000&bid=0013",
+    "NIGT": "https://www.nigt.re.kr/gtck/recruit.do",
+    "KIER": "https://www.kier.re.kr/board?menuId=MENU00459",
+    "NST": "https://www.nst.re.kr/www/selectBbsNttList.do?bbsNo=15&key=56",
+    "NST소관": "https://www.nst.re.kr/www/selectBbsNttList.do?key=61&bbsNo=19",
+}
 
 
 def get(url, accept=None):
@@ -25,8 +48,14 @@ def get(url, accept=None):
         h["Accept"] = accept
         h["X-Requested-With"] = "XMLHttpRequest"
     req = urllib.request.Request(url, headers=h)
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read()
+    for last in (False, True):  # 한 번 실패하면 3초 뒤 한 번만 다시 연다
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.read()
+        except Exception:
+            if last:
+                raise
+            time.sleep(3)
 
 
 def category(t):
@@ -71,7 +100,7 @@ def applyin_day(s):
 
 def source_failed(i, errors):
     """그 공고의 출처가 이번 수집에서 열리지 않았는지."""
-    key = {"nst": "NST:", "alio": "ALIO:"}.get(i.get("source"), i["org_short"] + (" applyin:" if i.get("source") == "applyin" and i.get("group") else ":"))
+    key = {"nst": "NST:", "alio": "ALIO:", "recruiter": i["org_short"] + " recruiter:"}.get(i.get("source"), i["org_short"] + (" applyin:" if i.get("source") == "applyin" and i.get("group") else ":"))
     return any(e.startswith(key) for e in errors)
 
 
@@ -102,15 +131,16 @@ def main():
             errors.append(f"{short}: {e}")
             continue
         for x in d:
-            if x.get("applicationStatus") not in ("inProgress", "readyApplication"):
+            st = phase(x.get("applicationBeginAt"), x.get("applicationEndAt"), x.get("applicationStatus") == "afterApplication", now)
+            if not st:
                 continue
             if x.get("projectDivision") == "always":
                 continue
             t = x["title"].strip()
-            it = {"id": f"{short}-{x['id']}", "org": orgs.get(short, short), "org_short": short, "title": t,
+            it = {"id": f"{'NST본부' if short == 'NST' else short}-{x['id']}", "org": orgs.get(short, short), "org_short": short, "title": t,
                   "category": category(t), "job_types": job_types(t), "degrees": None,
                   "start": day(x.get("applicationBeginAt")), "end": day(x.get("applicationEndAt")),
-                  "status": "접수 중" if x["applicationStatus"] == "inProgress" else "접수 전",
+                  "status": st,
                   "url": f"https://{sub}.fairy.im/announcement/detail/{x['id']}", "source": "fairy"}
             items.append(it)
             seen_keys.add((short, it["start"], it["end"]))
@@ -118,7 +148,8 @@ def main():
     # NST 공동채용: 기관 목록에 없는 것만
     try:
         for x in json.loads(get("https://onest.fairy.im/api/company/announcements")):
-            if x.get("applicationStatus") not in ("inProgress", "readyApplication"):
+            st = phase(x.get("applicationBeginAt"), x.get("applicationEndAt"), x.get("applicationStatus") == "afterApplication", now)
+            if not st or x.get("projectDivision") == "always":
                 continue
             t = x["title"].strip()
             m = re.match(r"\s*\(([^)]*)\)", t)
@@ -130,7 +161,7 @@ def main():
                 continue
             items.append({"id": f"NST-{x['id']}", "org": orgs.get(short, short), "org_short": short, "title": t,
                           "category": category(t), "job_types": job_types(t), "degrees": None,
-                          "start": key[1], "end": key[2], "status": "접수 중" if x["applicationStatus"] == "inProgress" else "접수 전",
+                          "start": key[1], "end": key[2], "status": st,
                           "url": f"https://onest.fairy.im/announcement/detail/{x['id']}", "source": "nst"})
             seen_keys.add(key)
     except Exception as e:
@@ -139,12 +170,13 @@ def main():
     # KARI
     try:
         for x in json.loads(get("https://kari.applyin.co.kr/jobs", accept="application/json"))["data"]:
-            if (x.get("status") or {}).get("code") not in ("ing", "ready", "wait"):
+            st = phase(x.get("start"), x.get("end"), (x.get("status") or {}).get("code") not in ("ing", "ready", "wait"), now)
+            if not st:
                 continue
             t = x["title"].strip()
             items.append({"id": f"KARI-{x['id']}", "org": orgs.get("KARI", "한국항공우주연구원"), "org_short": "KARI", "title": t,
                           "category": category(t), "job_types": job_types(t), "degrees": None,
-                          "start": applyin_day(x.get("start")), "end": applyin_day(x.get("end")), "status": "접수 중" if x["status"]["code"] == "ing" else "접수 전",
+                          "start": applyin_day(x.get("start")), "end": applyin_day(x.get("end")), "status": st,
                           "url": f"https://kari.applyin.co.kr/jobs/{x['id']}", "source": "applyin"})
     except Exception as e:
         errors.append(f"KARI: {e}")
@@ -182,41 +214,39 @@ def main():
     # 이번 달에 마감된 공개 공고는 달이 바뀔 때까지 남긴다(위젯이 달력에 회색으로만 그림, 대표님 지시 2026-11-10)
     pub_ids = {i["id"] for i in pub}
     for i in published.values():
-        keep = keep_closing(i, today, errors) if i["id"] not in pub_ids else None
+        if i["id"] in pub_ids:
+            continue
+        if i.get("source") == "board" and (not i.get("end") or i["end"] >= today):  # 점검이 누리집 게시판에서 직접 넣은 공고는 마감일까지 남긴다
+            pub.append(i)
+            continue
+        keep = keep_closing(i, today, errors)
         if keep:
             pub.append(keep)
+    pend += carry_pending(prev_pending, pub_ids | {i["id"] for i in items} | set(excluded), today, lambda i: source_failed(i, errors))
     items = sorted(pub, key=lambda i: (i["end"] or "9999", i["org_short"]))
     pend.sort(key=lambda i: (i["end"] or "9999", i["org_short"]))
     excl = sorted((x for x in excluded.values() if not x.get("end") or x["end"] >= today), key=lambda i: (i.get("end") or "9999", i.get("org_short", "")))
     # 누리집 게시판 새 글 → review_queue
     sp = os.path.join(ROOT, "data/seen_boards.json")
-    seen = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
-    queue = []
-    for short, url in BOARDS.items():
-        time.sleep(2)
-        try:
-            raw = get(url).decode("utf-8", "replace")
-        except Exception as e:
-            errors.append(f"{short} 게시판: {e}")
-            continue
-        titles = []
-        for a in re.findall(r"<a[^>]*>(.*?)</a>", raw, re.S):
-            t = html.unescape(re.sub(r"<[^>]+>|\s+", " ", a)).strip()
-            if 8 <= len(t) <= 120 and re.search(r"채용|모집|공고", t) and t not in titles:
-                titles.append(t)
-        old = set(seen.get(short, []))
-        if old:
-            for t in titles:
-                if t not in old:
-                    queue.append({"org_short": short, "org": orgs.get(short, short), "title": t, "board": url, "reason": "누리집 게시판 새 글", "found_at": today})
-        seen[short] = sorted(set(titles) | old)[-300:]
+    seen = load_seen(sp)
+    act = active_titles({"items": items, "pending": pend, "excluded": excl}, today)
+    names = {n for _, n in act}
+
+    def known(name, t):
+        return norm(t) in names if name == "NST소관" else (re.sub(r"[^A-Z]", "", name), norm(t)) in act
+
+    def make(name):
+        short = "NST" if name == "NST소관" else re.sub(r"[^A-Z]", "", name)
+        return {"org_short": short, "org": "NST 소관기관(제목으로 확인)" if name == "NST소관" else orgs.get(short, short)}
+    queue = scan_boards(BOARDS, seen, errors, today, known, make)
     json.dump(seen, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     cp = os.path.join(ROOT, "data/jcy_calendar.json")
     prev = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {}
     old_q = [q for q in prev.get("review_queue", []) if q.get("found_at", "") >= (now - timedelta(days=30)).strftime("%Y-%m-%d")]
     out = {"version": 2, "updated_at": now.isoformat(timespec="seconds"), "month": now.strftime("%Y-%m"),
            "note": "캘린더는 items만 띄운다. items = 클로드가 공고 원문으로 학위·직군을 확인해 공개한 것(checked_by 있음). pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글(확인 전). errors = 열리지 않은 출처(클로드가 다른 길로 확인). excluded = 클로드가 점검에서 뺀 공고(다시 수집하지 않음).",
-           "items": items, "pending": pend, "review_queue": old_q + queue, "errors": errors, "excluded": excl}
+           "items": items, "pending": pend, "review_queue": old_q + queue, "errors": errors, "excluded": excl,
+           "removed": removed_log(prev0, published, items, today, now), "fail_since": fail_since(prev0, errors, today)}
     json.dump(out, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"items {len(items)}, pending {len(pend)} (정규직 {sum(i['category']=='정규직' for i in pend)}), review_queue +{len(queue)}, errors {len(errors)}, excluded {len(excl)}")
     for e in errors:

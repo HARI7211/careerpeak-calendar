@@ -8,10 +8,14 @@
 """
 import json, os, re, time, urllib.request, urllib.parse, http.cookiejar, html
 from datetime import datetime, timedelta
-from fetch import KST, ROOT, applyin_day, category, job_types, keep_closing
+from fetch import KST, ROOT, applyin_day, category, job_types, keep_closing, source_failed
+from sources import active_titles, carry_pending, fail_since, kiost, load_seen, norm, phase, recruiter, recruiter_old, removed_log, scan_boards
 
 UA = {"User-Agent": "Mozilla/5.0"}  # 몇몇 기관은 이 값만 받는다(조회경로 정본 0-2)
 APPLYIN = {"KTR": "ktr", "ADD": "add"}
+RECRUITER = {"KOPRI": "kopri", "NNFC": "nnfc", "KATECH": "katech", "KICET": "kicet", "KIRAMS": "kirams", "IBS": "ibs"}  # 신형
+RECRUITER_OLD = {"KBRI": ("kbri", 6025)}  # 구형. 신형으로 바뀌면 「열리지 않은 출처」에 나온다
+MIXED = ("KETEP", "KTL")  # 입찰·사업 공고가 섞인 게시판
 BOARDS = {
     "STEPI": "https://www.stepi.re.kr/site/stepiko/ex/bbs/List.do?cbIdx=1252",
     "KEIT": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046",
@@ -27,6 +31,13 @@ BOARDS = {
     "KTL": "https://www.ktl.re.kr/notice/notice_2/menu1/notice_announcement.do",
     "KCL": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
     "KTC": "https://www.ktc.re.kr/web_united/board/list_season_02.asp?pagen=701",
+    "IBS": "https://www.ibs.re.kr/prog/recruit/kor/sub04_01/list.do?pageIndex=1",
+    "KISTEP": "https://www.kistep.re.kr/board.es?mid=a10405020000&bid=0026",
+    "KISDI": "https://www.kisdi.re.kr/bbs/list.do?key=m2101113056115",
+    "NRF": "https://www.nrf.re.kr/page/54?menuNo=54",
+    "NRF초빙": "https://www.nrf.re.kr/page/55?menuNo=55",
+    "KTR": "https://www.ktr.or.kr/customer-service/recruit-announce/list.do",
+    "KETEP": "https://www.ketep.re.kr/",
 }
 # ALIO에 기관 이름이 「한국해양과학기술원」으로 올라오지만 제목으로 부설기관을 가린다
 ALIO_SUB = {"한국해양과학기술원": [("선박해양플랜트연구소", "KRISO"), ("극지연구소", "KOPRI")]}
@@ -38,8 +49,14 @@ def get(url, data=None, accept=None, opener=None):
         h["Accept"] = accept
         h["X-Requested-With"] = "XMLHttpRequest"
     req = urllib.request.Request(url, data=data, headers=h)
-    with (opener or urllib.request.build_opener()).open(req, timeout=25) as r:
-        return r.read()
+    for last in (False, True):  # 한 번 실패하면 3초 뒤 한 번만 다시 연다
+        try:
+            with (opener or urllib.request.build_opener()).open(req, timeout=25) as r:
+                return r.read()
+        except Exception:
+            if last:
+                raise
+            time.sleep(3)
 
 
 def text(raw):
@@ -58,6 +75,8 @@ def main():
     now = datetime.now(KST)
     today = now.strftime("%Y-%m-%d")
     items, errors = [], []
+    jcy_names = {o["name"]: o["short"] for o in json.load(open(os.path.join(ROOT, "data/orgs.json"), encoding="utf-8"))["orgs"]}
+    jcy_alio = []  # ALIO에 있는 정출연 공고(정출연 사이트가 안 열릴 때를 위한 두 번째 길)
 
     def add(short, sid, t, start, end, status, url, source):
         o = by_short[short]
@@ -81,6 +100,8 @@ def main():
                 idx = re.search(r"recruitview.do\?idx=(\d+)", tr).group(1)
                 td = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
                 t, org, reg, dl = td[2], td[3], td[6], td[7]
+                if org in jcy_names:
+                    jcy_alio.append((jcy_names[org], org, idx, t, dl))
                 if org not in by_name:
                     continue
                 short = by_name[org]["short"]
@@ -100,17 +121,32 @@ def main():
     for short, sub in APPLYIN.items():
         try:
             for x in json.loads(get(f"https://{sub}.applyin.co.kr/jobs", accept="application/json"))["data"]:
-                if (x.get("status") or {}).get("code") not in ("ing", "ready", "wait"):
+                st = phase(x.get("start"), x.get("end"), (x.get("status") or {}).get("code") not in ("ing", "ready", "wait"), now)
+                if not st:
                     continue
                 add(short, x["id"], x["title"].strip(), applyin_day(x.get("start")), applyin_day(x.get("end")),
-                    "접수 중" if x["status"]["code"] == "ing" else "접수 전", f"https://{sub}.applyin.co.kr/jobs/{x['id']}", "applyin")
+                    st, f"https://{sub}.applyin.co.kr/jobs/{x['id']}", "applyin")
         except Exception as e:
             errors.append(f"{short} applyin: {e}")
 
-    items = [i for i in items if not i["end"] or i["end"] >= today]
-    # 공개(items)·대기(pending)·제외(excluded) 나누기: fetch.py와 같은 규칙
+    # recruiter(예전에는 브라우저로만 보던 곳)와 KIOST 채용사이트
     cp = os.path.join(ROOT, "data/sci_calendar.json")
     prev = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {}
+    urls = " ".join(i.get("url") or "" for i in prev.get("items", []) if i.get("source") != "recruiter")
+    readers = {k: (lambda p=p: recruiter(p, now)) for k, p in RECRUITER.items()}
+    readers.update({k: (lambda a=a: recruiter_old(a[0], a[1], now)) for k, a in RECRUITER_OLD.items()})
+    readers["KIOST"] = lambda: kiost(now)
+    for short, read in readers.items():
+        try:
+            for sn, t, start, end, status, url in read():
+                if not re.search(rf"(?<!\d){sn}(?!\d)", urls) and "[TEST]" not in t.upper():  # 점검이 같은 글을 이미 직접 넣었으면 건너뛴다
+                    add(short, f"rec{sn}", t, start, end, status, url, "recruiter")
+        except Exception as e:
+            errors.append(f"{short} recruiter: {e}")
+        time.sleep(1)
+
+    items = [i for i in items if not i["end"] or i["end"] >= today]
+    # 공개(items)·대기(pending)·제외(excluded) 나누기: fetch.py와 같은 규칙
     published = {i["id"]: i for i in prev.get("items", []) if i.get("checked_by")}
     prev_pending = {i["id"]: i for i in prev.get("pending", [])}
     excluded = {i["id"]: i for i in prev.get("excluded", [])}
@@ -144,45 +180,45 @@ def main():
     for i in published.values():
         if i["id"] in pub_ids:
             continue
-        if i.get("source") not in ("alio", "applyin") and (not i.get("end") or i["end"] >= today):
+        if i.get("source") not in ("alio", "applyin", "recruiter") and (not i.get("end") or i["end"] >= today):
             pub.append(i)
             continue
         keep = keep_closing(i, today, errors)
         if keep:
             pub.append(keep)
+    pend += carry_pending(prev_pending, pub_ids | {i["id"] for i in items} | set(excluded), today, lambda i: source_failed(i, errors))
     pub.sort(key=lambda i: (i["end"] or "9999", i["org_short"]))
     pend.sort(key=lambda i: (i["end"] or "9999", i["org_short"]))
     excl = sorted((x for x in excluded.values() if not x.get("end") or x["end"] >= today), key=lambda i: (i.get("end") or "9999", i.get("org_short", "")))
 
     # 누리집 게시판 새 글 → review_queue
     sp = os.path.join(ROOT, "data/seen_boards_sci.json")
-    seen = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
-    queue = []
-    for key, url in BOARDS.items():
-        short = re.sub(r"[^A-Z]", "", key)
-        time.sleep(1)
-        try:
-            raw = text(get(url))
-        except Exception as e:
-            errors.append(f"{key} 게시판: {e}")
-            continue
-        titles = []
-        for a in re.findall(r"<a[^>]*>(.*?)</a>", raw, re.S):
-            t = html.unescape(re.sub(r"<[^>]+>|\s+", " ", a)).strip()
-            if 8 <= len(t) <= 120 and re.search(r"채용|모집|공고", t) and t not in titles:
-                titles.append(t)
-        old = set(seen.get(key, []))
-        if old:
-            for t in titles:
-                if t not in old:
-                    queue.append({"org_short": short, "org": by_short[short]["name"], "group": by_short[short]["group"], "title": t,
-                                  "board": url, "reason": "누리집 게시판 새 글", "found_at": today})
-        seen[key] = sorted(set(titles) | old)[-300:]
+    seen = load_seen(sp)
+    act = active_titles({"items": pub, "pending": pend, "excluded": excl}, today)
+
+    def org_of(name):
+        return re.sub(r"[^A-Z]", "", name)
+
+    def make(name):
+        o = by_short[org_of(name)]
+        return {"org_short": o["short"], "org": o["name"], "group": o["group"]}
+    queue = scan_boards(BOARDS, seen, errors, today, lambda name, t: (org_of(name), norm(t)) in act, make, MIXED)
+    # ALIO에만 보이는 정출연 공고는 정출연 자료의 review_queue로
+    jp = os.path.join(ROOT, "data/jcy_calendar.json")
+    jcy = json.load(open(jp, encoding="utf-8"))
+    jact = active_titles(jcy, today)
+    old = set(seen.get("ALIO정출연", []))
+    new = [x for x in jcy_alio if x[2] not in old and (x[0], norm(x[3])) not in jact]
+    if new:
+        jcy["review_queue"] += [{"org_short": s_, "org": o_, "title": t_, "board": f"https://job.alio.go.kr/recruitview.do?idx={n_}", "key": n_, "reason": f"ALIO에는 있고 캘린더에는 없음(마감 {d_})", "found_at": today} for s_, o_, n_, t_, d_ in new]
+        json.dump(jcy, open(jp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        seen["ALIO정출연"] = sorted(old | {x[2] for x in new})[-500:]
     json.dump(seen, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     old_q = [q for q in prev.get("review_queue", []) if q.get("found_at", "") >= (now - timedelta(days=30)).strftime("%Y-%m-%d")]
     out = {"version": 1, "updated_at": now.isoformat(timespec="seconds"), "month": now.strftime("%Y-%m"),
            "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
-           "items": pub, "pending": pend, "review_queue": old_q + queue, "errors": errors, "excluded": excl}
+           "items": pub, "pending": pend, "review_queue": old_q + queue, "errors": errors, "excluded": excl,
+           "removed": removed_log(prev, published, pub, today, now), "fail_since": fail_since(prev, errors, today)}
     json.dump(out, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"sci items {len(pub)}, pending {len(pend)}, review_queue +{len(queue)}, errors {len(errors)}, excluded {len(excl)}")
     for e in errors:

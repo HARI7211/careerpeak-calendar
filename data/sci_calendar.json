@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T19:53:50+09:00",
+ "updated_at": "2026-12-22T20:13:34+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1864,16 +1864,31 @@
    "checked_at": "2026-12-22T19:50:59+09:00"
   }
  ],
- "pending": [],
- "review_queue": [],
- "errors": [
-  "KTR applyin: <urlopen error timed out>",
-  "ADD applyin: <urlopen error timed out>",
-  "KEIT 게시판: <urlopen error timed out>",
-  "KRISO 게시판: <urlopen error timed out>",
-  "KRISO공지 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+ "pending": [
+  {
+   "id": "KIRAMS-rec70411",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "group": "국책연구소",
+   "title": "별정직 직원 모집 재공고(약제팀)",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2025-05-21",
+   "end": "2026-12-31",
+   "status": "접수 중",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/70411",
+   "source": "recruiter",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-22",
+   "check_note": "약제팀 별정직. 공고 화면에 모집 분야 설명과 첨부가 없어 약사 모집인지 확인 못 함(2026-12-22)"
+  }
  ],
+ "review_queue": [],
+ "errors": [],
  "excluded": [
   {
    "id": "IBS-alio307872",
@@ -1918,6 +1933,107 @@
    "reason": "인재풀 상시 등록(~2030-12-31). 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
    "excluded_by": "claude",
    "excluded_at": "2026-11-09"
+  },
+  {
+   "id": "IBS-rec137429",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "title": "2026-8회 기초과학연구원 별정직 채용",
+   "end": "2026-12-30",
+   "url": "https://ibs.recruiter.co.kr/career/jobs/137429",
+   "reason": "IBS-alio308085와 같은 공고(겹침)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIRAMS-rec127013",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "별정직 직원 모집 재공고(건강증진센터)",
+   "end": "2026-12-31",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/127013",
+   "reason": "모집분야 초빙의 2명. 의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIRAMS-rec107907",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "정규직(의사) 직원 모집 재공고(혈액종양내과)",
+   "end": "2026-12-31",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/107907",
+   "reason": "의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIRAMS-rec107291",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "별정직 직원 모집 공고(응급실)",
+   "end": "2026-12-31",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/107291",
+   "reason": "모집분야 초빙의 또는 계약의. 의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIRAMS-rec92552",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "정규직 의사 모집 [소화기내과]",
+   "end": "2026-12-31",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/92552",
+   "reason": "의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIRAMS-rec39473",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "정규직 의사 모집 (마취통증의학과)",
+   "end": "2026-12-31",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/39473",
+   "reason": "의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "IBS-rec137660",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "title": "제2027-1회 기초과학연구원 별정직 장애인 제한경쟁 채용",
+   "end": "2027-01-03",
+   "url": "https://ibs.recruiter.co.kr/career/jobs/137660",
+   "reason": "IBS-alio308133과 같은 공고(겹침)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIOST-rec15",
+   "org": "한국해양과학기술원",
+   "org_short": "KIOST",
+   "title": "[제27-03-01호]2027년 1차 한국해양과학기술원 직원(육아휴직 대체인력) 채용",
+   "end": "2027-01-06",
+   "url": "https://kiost.fairyhr.com/announcement/detail/15",
+   "reason": "KIOST-alio308266과 같은 공고(겹침)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIRAMS-rec135559",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "2027년도 상반기 전공의(인턴) 모집 공고",
+   "end": "2027-02-02",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/135559",
+   "reason": "전공의(인턴), 의사면허 대상. 의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-22T20:15:29+09:00"
   }
- ]
+ ],
+ "removed": [],
+ "fail_since": {}
 }

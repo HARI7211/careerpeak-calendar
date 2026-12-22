@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-22T19:51:17+09:00",
+ "updated_at": "2026-12-22T20:12:31+09:00",
  "month": "2026-12",
  "note": "캘린더는 items만 띄운다. items = 클로드가 공고 원문으로 학위·직군을 확인해 공개한 것(checked_by 있음). pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글(확인 전). errors = 열리지 않은 출처(클로드가 다른 길로 확인). excluded = 클로드가 점검에서 뺀 공고(다시 수집하지 않음).",
  "items": [
@@ -552,6 +552,50 @@
    "checked_at": "2026-12-16T09:44:40+09:00"
   },
   {
+   "id": "NST본부-34",
+   "org": "NST",
+   "org_short": "NST",
+   "title": "2026년도 정규직(행정전문화) 2-1차 채용(신규-정보보안) 공고",
+   "category": "정규직",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-14",
+   "end": "2026-12-29",
+   "status": "접수 중",
+   "url": "https://nst.fairy.im/announcement/detail/34",
+   "source": "fairy",
+   "degree_note": "행정전문화(정보보안) 원급 2명, 정규직, 세종. 정보보안·전산 분야 학사 이상(2027년 2월 졸업예정자 포함) 또는 정보보안기사·정보처리기사 소지자. 필기(직업기초능력) 있음. 같은 날 공고된 경력 채용과 중복 지원 불가. 접수 12-29 14:00까지",
+   "evidence": "공고문 PDF(NST 본부 게시판 53017) 1~3쪽 채용분야·응시자격·접수기간, fairy 목록 시각",
+   "checked_by": "claude",
+   "checked_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "NST본부-33",
+   "org": "NST",
+   "org_short": "NST",
+   "title": "2026년도 정규직(행정전문화) 2-1차 채용(경력-정보보안) 공고",
+   "category": "정규직",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [],
+   "start": "2026-12-14",
+   "end": "2026-12-29",
+   "status": "접수 중",
+   "url": "https://nst.fairy.im/announcement/detail/33",
+   "source": "fairy",
+   "degree_note": "학력 요건 없음. 행정전문화(정보보안) 경력 14명(책임 1·선임 6·원 7), 정규직, 세종. 정보보안·전산 경력 책임 10년·선임 5년·원 3년 이상. 같은 날 공고된 신규 채용과 중복 지원 불가. 접수 12-29 14:00까지",
+   "evidence": "공고문 PDF(NST 본부 게시판 53018) 1~2쪽 채용분야·응시자격, fairy 목록 시각",
+   "checked_by": "claude",
+   "checked_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
    "id": "KARI-23969",
    "org": "한국항공우주연구원",
    "org_short": "KARI",
@@ -600,6 +644,26 @@
    "checked_at": "2026-12-18T09:05:20+09:00"
   },
   {
+   "id": "KIST-board-2026-12-14-18758",
+   "org": "한국과학기술연구원",
+   "org_short": "KIST",
+   "title": "강원특별자치도 지역 자율 R&D 사업단 사무국장 초빙 공고",
+   "category": "비정규·기타",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [],
+   "start": "2026-12-14",
+   "end": "2026-12-30",
+   "status": "접수 중",
+   "url": "https://kist.re.kr/ko/notice/employment-announcement.do?mode=view&articleNo=18758",
+   "source": "board",
+   "degree_note": "학력 무관. 사무국장 1명, 강릉분원, 임기 3년(별정직 고용계약 또는 파견). 과학기술정책·연구개발과제 기획·관리 또는 지역산업·지역혁신 분야 전문성 보유자. 이메일 접수 12-30 17:00까지",
+   "evidence": "KIST 채용공고 게시판 본문 응모 자격·접수기간",
+   "checked_by": "claude",
+   "checked_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
    "id": "KRIBB-30",
    "org": "한국생명공학연구원",
    "org_short": "KRIBB",
@@ -623,10 +687,7 @@
    "degree_note": "계약직 16개 분야 59명(연구원·기술원·행정원, 연구실안전관리 현장검사 30명 오창): 학사 이상 10개 분야, 석사 이상 5개 분야, 국가통합 바이오 빅데이터 기획·분석은 박사 또는 석사 후 경력 2년. 2027년 2월 학위 취득 예정자 지원 가능. 접수 2027-01-04 18:00까지",
    "evidence": "공고 본문 이미지 1~2쪽 모집대상 개요 표(전공 및 학위 소지 요건), 3. 공통지원자격, 직무명세서 PDF 학력 칸",
    "checked_by": "claude",
-   "checked_at": "2026-12-21T12:49:45+09:00",
-   "changed": [
-    "title"
-   ]
+   "checked_at": "2026-12-21T12:49:45+09:00"
   },
   {
    "id": "KARI-24018",
@@ -680,9 +741,8 @@
  ],
  "pending": [],
  "review_queue": [],
- "errors": [
-  "KARI: <urlopen error timed out>",
-  "KRRI 게시판: <urlopen error timed out>"
- ],
- "excluded": []
+ "errors": [],
+ "excluded": [],
+ "removed": [],
+ "fail_since": {}
 }

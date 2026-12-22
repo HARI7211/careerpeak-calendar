@@ -2,7 +2,7 @@
 
 대표님 지시(2026-11-03): 「25개중에 정보가 찾아지지 않거나 정보가 안보이는 경우나 보조 확인이 필요할 경우 클로드를 통해서 다시 점검해서 정보를 보충한다음에 캘린더로 넘겨줘야할 것 같아.」
 
-점검 주기: 매주 월·수·금 08:30(대표님 확정 2026-11-03, 회사 맥북 예약 작업 「【월·수·금】정출연 캘린더 공고 점검」). 대표님이 「캘린더 점검해」라고 하면 그때도 한다.
+점검 주기: 매일 08:30(팀장 지시 2026-12-22 「누락되는 공고 없도록」. 그 전에는 월·수·금이라 화·목·금 오후·주말에 나온 공고가 최대 3일 안 보였다). 대표님이 「캘린더 점검해」라고 하면 그때도 한다.
 
 캘린더는 `data/jcy_calendar.json`의 `items`만 띄운다. 자동 수집(`scripts/fetch.py`, 매일 06:23, 예비 07:47)은 새 공고를 `pending`에만 넣는다. 클로드가 아래 순서로 확인해 `items`로 옮긴다.
 
@@ -10,6 +10,16 @@
 - GitHub 예약 실행이 걸리지 않는 일이 있어(2026-11-04 두 번 확인), 회사 맥북이 매일 06:45에 오늘 수집 여부를 보고 안 됐으면 `gh workflow run`으로 수동 실행한다(launchd `kr.careerpeak.calendar-fetch`, 기록 `~/Library/Logs/careerpeak-calendar-fetch.log`). 맥이 잠자기였으면 깨어날 때 돈다.
 - `gh run list --workflow update.yml --event schedule -L 3`에 오늘(한국 날짜) 성공한 실행이 있는지, `data/jcy_calendar.json`의 `updated_at`이 오늘인지 본다.
 - 없으면 `gh workflow run update.yml`로 수동 실행하고 `gh run watch`로 끝까지 기다린 뒤 `git pull --rebase`하고 점검을 시작한다. 보고에 「예약 실행 빠짐, 수동 실행함」을 적는다.
+
+## 0-1. 누락 점검표로 시작하고 끝낸다 (2026-12-22 팀장 지시)
+1. `git pull --rebase` 뒤 `updated_at`이 오늘이 아니거나 `fail_since`에 출처가 있으면 이 맥에서 `python3 scripts/fetch.py && python3 scripts/fetch_sci.py`를 차례로 돌린다(각 1~2분, 두 개를 동시에 돌리지 않는다). 이 맥에서는 KARI·KTR·ADD·KEIT·KRISO·KOPTI도 열린다.
+2. `python3 scripts/audit.py`가 적은 줄을 하나씩 처리한다. 「통과」가 나올 때까지 점검을 끝내지 않는다. 원문으로도 확인이 안 되는 공고만 `check_note`를 적고 보류로 둔다.
+   - 확인 대기 → 1절. 새 글 → 2절. 안 열린 출처 → 3절(이 맥에서도 이틀 넘게 안 열리면 주소가 바뀌었는지 보고 코드를 고친다).
+   - 마감 전인데 목록에서 사라짐 → 원문을 연다. 기관이 내렸으면 `removed` 칸에 `checked: "claude"`, 아직 있으면 `items`로 되돌리고 왜 빠졌는지 찾는다.
+   - 원문 바뀜 → 바뀐 제목·날짜를 원문과 대조하고 `changed`를 지운다.
+   - 이미 올린 공고와 같은 글이면 `excluded`에 「겹침」으로 옮긴다.
+3. 따로 만든 목록과 한 번 더 대조한다: 가장 최근 `회사맥북/기록/`의 정출연(월·수·금)·과기공공(화·목) 접수현황 기록에 있는데 캘린더 `items`·`pending`·`excluded`에 없는 공고를 찾는다. 있으면 원문을 확인해 넣고, 어느 출처가 놓쳤는지 `scripts/`를 고친다(2026-12-22에 KIST 사무국장·NST 본부 2건을 이 대조로 찾음).
+4. 보고 첫 줄에 점검표 결과(통과·보류 건수)와 마감 달별 건수(이번 달·다음 달·그다음 달)를 적는다.
 
 ## 1. pending (자동 수집, 확인 전)
 1. 공고 원문을 연다. fairy 공고는 `https://{약칭}.fairy.im/api/company/announcement/{번호}`(본문과 첨부파일 주소), KARI는 `https://kari.applyin.co.kr/jobs/{번호}`.
@@ -35,7 +45,7 @@
 - 대표님 지시(2026-11-09): 정출연 밖 과학기술 공공기관 28곳(`data/orgs_sci.json`)도 캘린더로 만든다. 위젯은 정출연만 / 과기 28곳만 / 둘 다 세 가지로 바꿔 본다.
 - 자동 수집은 `scripts/fetch_sci.py`(ALIO 진행중 목록, applyin KTR·ADD, 누리집 게시판 14곳 새 글). 형식과 규칙은 jcy_calendar.json과 같다(items·pending·review_queue·errors·excluded, 공고마다 `group`).
 - 점검도 1~3번과 같다. ALIO 공고는 상세(`job.alio.go.kr/recruitview.do?idx=`)와 첨부로 원문을 본다. 연구·기술·행정 밖 직무(의사·간호사·미화·시설관리, 인재풀 상시 등록 등)는 excluded로 옮긴다.
-- 브라우저로만 열리는 곳(KOPRI·KBRI·NNFC·KATECH·KETEP·KICET 상세)은 수집되지 않는다. 화·목 과기공공 작업 기록(`회사맥북/기록/YYYY-MM-DD_과기공공채용접수현황.md`)에서 접수 중 공고를 찾아 원문을 확인하고 items에 직접 넣는다(`id`: `{약칭}-board-{접수 시작일}`, `source: "board"`). 이렇게 넣은 공고는 자동 수집이 마감일까지 남긴다.
+- KOPRI·KBRI·NNFC·KATECH·KETEP·KICET은 2026-12-22부터 자동 수집된다(채용사이트 목록 주소와 KETEP 첫 화면). 공고 본문은 브라우저로 연다. 점검이 게시판 글로 직접 넣는 공고는 `id` `{약칭}-board-{접수 시작일}-{글 번호}`, `source: "board"`로 두면 자동 수집이 마감일까지 남긴다.
 
 ## 4. 저장
 - 바뀐 `data/jcy_calendar.json`을 저장소에 올린다. 자동 수집과 겹치지 않게 06:20~06:35, 07:45~08:00은 피한다(겹쳐서 push가 거절되면 `git pull --rebase` 뒤 다시 push).

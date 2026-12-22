@@ -24,3 +24,12 @@
 - `jcy_columns.json`: 기관별 관련 칼럼 연결표(칼럼 게시판 /66 제목에 기관 이름·약칭이 있는 글, 최신순). `build_column_map.py`로 만든다.
 - `sci_calendar.json`: 정출연 밖 과학기술 공공기관 28곳(`orgs_sci.json`) 자료. 형식은 같고, 공고마다 `group`(사업발주·싱크탱크 / 국책연구소 / 원자력 안전 / 전문연구소·시험기관·국방)이 있다. `source`는 alio, applyin, board.
 - 확인 절차는 `CHECK.md`.
+
+## 누락 막기 장치 (팀장 지시 2026-12-22 「계속 계속 누락되는 공고 없도록」)
+- `removed`: 마감 전인데 출처 목록에서 사라져 뺀 공고(30일 보관). 원문을 열어 기관이 내린 것이 맞으면 `checked: "claude"`를 붙이고, 아니면 `items`로 되돌린다.
+- `fail_since`: 출처마다 언제부터 안 열렸는지. 다시 열리면 지워진다.
+- 출처가 안 열린 날에는 `items`뿐 아니라 `pending`도 그대로 남는다.
+- 접수 상태(접수 전·접수 중)는 사이트의 상태 이름이 아니라 접수 시각으로 정한다. 접수 시작 전에 올라온 공고도 `pending`에 들어온다.
+- `source`에 `recruiter`(KOPRI·NNFC·KATECH·KICET·KIRAMS·IBS·KBRI·KIOST 채용사이트)가 있다. 국가과학기술연구회 본부는 `org_short` NST, id는 `NST본부-번호`.
+- 게시판 새 글은 글 주소(없으면 제목과 날짜)로 가려낸다. 같은 제목으로 다시 올린 공고도 `review_queue`에 들어온다.
+- `scripts/audit.py`가 위 자리를 모두 훑어 「누락 점검: 통과」 또는 볼 것 목록을 낸다.
