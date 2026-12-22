@@ -200,6 +200,14 @@
    "region": "서울",
    "site": "https://www.nigt.re.kr",
    "site_checked": false
+  },
+  {
+   "name": "국가과학기술연구회",
+   "short": "NST",
+   "ministry": "NST",
+   "region": "세종",
+   "site": "https://www.nst.re.kr",
+   "site_checked": true
   }
  ]
 }
