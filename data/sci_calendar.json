@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T20:31:03+09:00",
+ "updated_at": "2026-12-23T06:46:10+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1885,30 +1885,33 @@
    ],
    "found_at": "2026-12-22",
    "check_note": "약제팀 별정직. 공고 화면에 모집 분야 설명과 첨부가 없어 약사 모집인지 확인 못 함(2026-12-22)"
+  },
+  {
+   "id": "IBS-alio308294",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-4회 IBS 융합과학 연구클러스터 연구직 채용공고",
+   "category": "기타",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": null,
+   "start": "2026-12-23",
+   "end": "2027-01-08",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308294",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨"
+   ],
+   "found_at": "2026-12-23"
   }
  ],
  "review_queue": [],
- "errors": [
-  "KTR applyin: <urlopen error timed out>",
-  "ADD applyin: <urlopen error timed out>",
-  "KEIT 게시판: <urlopen error timed out>",
-  "KIDA 게시판: <urlopen error timed out>",
-  "KRISO 게시판: <urlopen error timed out>",
-  "KRISO공지 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
- ],
+ "errors": [],
  "excluded": [
-  {
-   "id": "IBS-alio307872",
-   "org": "기초과학연구원",
-   "org_short": "IBS",
-   "title": "제2026-7회 기초과학연구원 별정직 채용 공고",
-   "end": "2026-12-22",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=307872",
-   "reason": "보건관리자(보건업무, 육아휴직 대체) 1명만 모집. 자격이 의사·간호사·산업보건지도사·산업위생관리산업기사 등 보건관리자 자격이라 연구·기술·행정 밖 직무로 봄(대표님 확정 2026-11-03 기준, KIRAMS 보건직 전례)",
-   "excluded_by": "claude",
-   "excluded_at": "2026-12-09T09:28:24+09:00"
-  },
   {
    "id": "IBS-alio308129",
    "org": "기초과학연구원",
@@ -2043,13 +2046,5 @@
   }
  ],
  "removed": [],
- "fail_since": {
-  "ADD applyin": "2026-12-22",
-  "KEIT 게시판": "2026-12-22",
-  "KIDA 게시판": "2026-12-22",
-  "KOPTI 게시판": "2026-12-22",
-  "KRISO 게시판": "2026-12-22",
-  "KRISO공지 게시판": "2026-12-22",
-  "KTR applyin": "2026-12-22"
- }
+ "fail_since": {}
 }
