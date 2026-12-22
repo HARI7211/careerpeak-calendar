@@ -67,16 +67,17 @@ def source_failed(i, errors):
 
 
 def keep_closing(i, today, errors):
-    """이번 수집 목록에 없는 공개 공고 가운데 이번 달 마감 공고를 남긴다. 남기지 않을 것은 None.
-    마감 당일(end == today)에 원문이 먼저 닫혀도 사라지지 않게 「마감」으로 남긴다(팀장 지시 2026-12-22).
-    마감 당일인데 출처가 열리지 않은 것이면 아직 접수 중일 수 있어 상태를 그대로 둔다."""
+    """이번 수집 목록에 없는 공개 공고 가운데 남길 것을 돌려준다. 남기지 않을 것은 None.
+    - 출처가 열리지 않은 날: 아직 마감 전(마감 당일·마감일 없음 포함)이면 지난 내용을 그대로 둔다(팀장 지시 2026-12-22).
+    - 마감 당일(end == today)에 원문이 먼저 닫힘: 「마감」으로 남긴다(팀장 지시 2026-12-22).
+    - 마감일이 지남: 이번 달에 마감된 것만 「마감」으로 남긴다.
+    - 출처는 열렸는데 마감 전 공고가 목록에 없음: 기관이 내린 것으로 보고 뺀다."""
     end = i.get("end")
+    if (not end or end >= today) and source_failed(i, errors):
+        return dict(i)
     if not end or end > today or end[:7] != today[:7]:
         return None
-    keep = dict(i)
-    if end < today or not source_failed(i, errors):
-        keep["status"] = "마감"
-    return keep
+    return dict(i, status="마감")
 
 
 def main():

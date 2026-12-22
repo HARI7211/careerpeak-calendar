@@ -74,6 +74,8 @@ def main():
             s = text(get("https://job.alio.go.kr/recruit.do", data=body, opener=op))
             trs = re.findall(r'<tr>\s*<td style="border-left.*?</tr>', s, re.S)
             if not trs:
+                if p == 1:  # 첫 쪽이 비면 목록이 끝난 게 아니라 제대로 열리지 않은 것
+                    raise RuntimeError("목록 첫 쪽에 공고가 없음")
                 break
             for tr in trs:
                 idx = re.search(r"recruitview.do\?idx=(\d+)", tr).group(1)
