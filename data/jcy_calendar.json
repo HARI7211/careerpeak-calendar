@@ -361,6 +361,26 @@
    "checked_at": "2026-12-04T09:17:33+09:00"
   },
   {
+   "org": "국가과학기술연구회",
+   "org_short": "NST",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [],
+   "source": "fairy",
+   "status": "마감",
+   "checked_by": "claude",
+   "checked_at": "2026-12-23T08:55:00+09:00",
+   "id": "NST본부-36",
+   "title": "2026년도 NAIS-제5차 정규직(행정일반) 채용 공고",
+   "category": "정규직",
+   "start": "2026-12-04",
+   "end": "2026-12-21",
+   "url": "https://nst.fairy.im/announcement/detail/36",
+   "degree_note": "학력 무관(직무 관련 별도 응시자격 없음). 국가과학AI연구센터(NAIS) 행정일반(예산) 행정원 1명, 정규직. 접수 12-21 16:00 전까지(마감)",
+   "evidence": "fairy 상세 첨부 [붙임1] 공고문 PDF 1쪽 채용분야 및 인원·응시자격, 2쪽 접수기간. 12-22 밤 NST 본부 수집을 넣기 전에 마감돼 빠졌고 12-21 정출연 접수현황 기록과 대조해 찾음"
+  },
+  {
    "id": "KASI-34",
    "org": "한국천문연구원",
    "org_short": "KASI",
@@ -383,6 +403,26 @@
    "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
    "checked_by": "claude",
    "checked_at": "2026-12-02T09:08:52+09:00"
+  },
+  {
+   "org": "국가과학기술연구회",
+   "org_short": "NST",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [],
+   "source": "fairy",
+   "status": "마감",
+   "checked_by": "claude",
+   "checked_at": "2026-12-23T08:55:00+09:00",
+   "id": "NST본부-37",
+   "title": "2026년도 NAIS-제6차 기간제 근로자 채용 공고",
+   "category": "비정규·기타",
+   "start": "2026-12-07",
+   "end": "2026-12-22",
+   "url": "https://nst.fairy.im/announcement/detail/37",
+   "degree_note": "학력 무관(직무 관련 별도 응시자격 없음). 국가과학AI연구센터(NAIS) 경영지원팀 행정직 사업인력 1명, 기간제(임용일~2028-05-31). 접수 12-22 16:00 전까지(마감)",
+   "evidence": "fairy 상세 첨부 [붙임1] 공고문 PDF 1쪽 채용개요·응시자격, 2쪽 접수기간. 12-22 밤 NST 본부 수집을 넣기 전에 마감돼 빠졌고 12-21 정출연 접수현황 기록과 대조해 찾음"
   },
   {
    "id": "KIER-20",

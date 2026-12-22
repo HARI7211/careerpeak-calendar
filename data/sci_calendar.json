@@ -1839,6 +1839,33 @@
    "checked_at": "2026-12-22T19:50:59+09:00"
   },
   {
+   "id": "IBS-alio308294",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "제2026-4회 IBS 융합과학 연구클러스터 연구직 채용공고",
+   "category": "박사후·연수연구원",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-23",
+   "end": "2027-01-08",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308294",
+   "source": "alio",
+   "degree_note": "융합과학 연구클러스터(울산 UNIST) 3개 연구단 23명. 선임연구원 3명 박사, 박사후연구원 15명(박사 취득 5년 이내 또는 3개월 이내 취득 예정), 연구원 5명 학사 이상. 분야 중복 지원 불가, 이메일 접수 2027-01-08 18:00까지",
+   "evidence": "ALIO 상세(학력정보 대졸·석사·박사), 첨부 채용공고(국문) PDF 1~2쪽 채용분야 및 인원 표, 4쪽 접수기간",
+   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172743137",
+   "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
+   "checked_by": "claude",
+   "checked_at": "2026-12-23T08:55:00+09:00"
+  },
+  {
    "id": "IBS-alio308246",
    "org": "기초과학연구원",
    "org_short": "IBS",
@@ -1864,51 +1891,7 @@
    "checked_at": "2026-12-22T19:50:59+09:00"
   }
  ],
- "pending": [
-  {
-   "id": "KIRAMS-rec70411",
-   "org": "한국원자력의학원",
-   "org_short": "KIRAMS",
-   "group": "국책연구소",
-   "title": "별정직 직원 모집 재공고(약제팀)",
-   "category": "비정규·기타",
-   "job_types": [],
-   "degrees": null,
-   "start": "2025-05-21",
-   "end": "2026-12-31",
-   "status": "접수 중",
-   "url": "https://kirams.recruiter.co.kr/career/jobs/70411",
-   "source": "recruiter",
-   "reasons": [
-    "지원 학위 확인 필요",
-    "직군 제목에 없음"
-   ],
-   "found_at": "2026-12-22",
-   "check_note": "약제팀 별정직. 공고 화면에 모집 분야 설명과 첨부가 없어 약사 모집인지 확인 못 함(2026-12-22)"
-  },
-  {
-   "id": "IBS-alio308294",
-   "org": "기초과학연구원",
-   "org_short": "IBS",
-   "group": "국책연구소",
-   "title": "제2026-4회 IBS 융합과학 연구클러스터 연구직 채용공고",
-   "category": "기타",
-   "job_types": [
-    "연구"
-   ],
-   "degrees": null,
-   "start": "2026-12-23",
-   "end": "2027-01-08",
-   "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308294",
-   "source": "alio",
-   "reasons": [
-    "지원 학위 확인 필요",
-    "종류 분류 안 됨"
-   ],
-   "found_at": "2026-12-23"
-  }
- ],
+ "pending": [],
  "review_queue": [],
  "errors": [],
  "excluded": [
@@ -1988,6 +1971,17 @@
    "reason": "의사 모집. 연구·기술·행정 밖 직무(대표님 확정 2026-11-03)",
    "excluded_by": "claude",
    "excluded_at": "2026-12-22T20:15:29+09:00"
+  },
+  {
+   "id": "KIRAMS-rec70411",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "title": "별정직 직원 모집 재공고(약제팀)",
+   "end": "2026-12-31",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/70411",
+   "reason": "약제팀 별정직. 채용사이트 상세(API)의 직무 태그가 「의료 · 보건」이고 본문·첨부가 비어 있으며 2025-05-21부터 열어 둔 공고. 연구·기술·행정 밖 의료직으로 봄(대표님 확정 2026-11-03 기준, 같은 기관 건강증진센터·응급실 별정직 전례)",
+   "excluded_by": "claude",
+   "excluded_at": "2026-12-23T08:55:00+09:00"
   },
   {
    "id": "IBS-rec137660",
