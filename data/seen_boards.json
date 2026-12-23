@@ -223,7 +223,8 @@
   "./selectBbsNttView.do?key=56&bbsNo=15&nttNo=52941&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
   "./selectBbsNttView.do?key=56&bbsNo=15&nttNo=52959&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
   "./selectBbsNttView.do?key=56&bbsNo=15&nttNo=53017&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
-  "./selectBbsNttView.do?key=56&bbsNo=15&nttNo=53018&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode="
+  "./selectBbsNttView.do?key=56&bbsNo=15&nttNo=53018&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
+  "./selectBbsNttView.do?key=56&bbsNo=15&nttNo=53145&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode="
  ],
  "NST소관": [
   "./selectBbsNttView.do?key=61&bbsNo=19&nttNo=52990&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
@@ -233,6 +234,7 @@
   "./selectBbsNttView.do?key=61&bbsNo=19&nttNo=53022&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
   "./selectBbsNttView.do?key=61&bbsNo=19&nttNo=53112&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
   "./selectBbsNttView.do?key=61&bbsNo=19&nttNo=53118&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
-  "./selectBbsNttView.do?key=61&bbsNo=19&nttNo=53119&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode="
+  "./selectBbsNttView.do?key=61&bbsNo=19&nttNo=53119&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=",
+  "./selectBbsNttView.do?key=61&bbsNo=19&nttNo=53139&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode="
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T11:59:19+09:00",
+ "updated_at": "2026-12-24T06:57:45+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1027,7 +1027,7 @@
    ],
    "start": "2026-12-08",
    "end": "2026-12-23",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307830",
    "source": "alio",
    "degree_note": "분자활성 촉매반응 연구단(KAIST 캠퍼스, 대전) 박사후연구원 3명, 유기화학 등. 임용예정일 2027-03-01 기준 박사 취득 5년 이내 또는 3개월 이내 취득 예정. 접수 12-23 18:00까지",
@@ -1052,7 +1052,7 @@
    ],
    "start": "2026-12-08",
    "end": "2026-12-23",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307832",
    "source": "alio",
    "degree_note": "첨단 반응동역학 연구단(KAIST 캠퍼스, 대전) 박사후연구원 2명(TRXL 1, 계산·시뮬레이션 1), 화학·물리·생명 분야. 박사 취득 5년 이내 또는 3개월 이내 취득 예정. 접수 12-23 18:00까지",
@@ -1077,7 +1077,7 @@
    ],
    "start": "2026-12-08",
    "end": "2026-12-23",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307800",
    "source": "alio",
    "degree_note": "반데르발스 양자 물질 연구단(포항, 포스텍 캠퍼스) 2명. 연구직/선임연구원 1명 관련 분야 박사, 박사후연구원 1명 박사 취득 5년 이내 또는 3개월 이내 취득 예정. 접수 12-23 18:00까지",
@@ -1891,16 +1891,52 @@
    "checked_at": "2026-12-22T19:50:59+09:00"
   }
  ],
- "pending": [],
- "review_queue": [],
- "errors": [
-  "KTR applyin: <urlopen error timed out>",
-  "ADD applyin: <urlopen error timed out>",
-  "KEIT 게시판: <urlopen error timed out>",
-  "KRISO 게시판: <urlopen error timed out>",
-  "KRISO공지 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+ "pending": [
+  {
+   "id": "KINAC-alio308316",
+   "org": "한국원자력통제기술원",
+   "org_short": "KINAC",
+   "group": "원자력 안전",
+   "title": "2027년도 한국원자력통제기술원 정규직 채용(연구직)",
+   "category": "정규직",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": null,
+   "start": "2026-12-23",
+   "end": "2027-01-06",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308316",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요"
+   ],
+   "found_at": "2026-12-24"
+  }
  ],
+ "review_queue": [
+  {
+   "org_short": "KRISO",
+   "org": "선박해양플랜트연구소",
+   "group": "국책연구소",
+   "title": "새글 AI완전자율운항선박 기술개발사업 통합사업단 계약직 채용 공고(2차)",
+   "board": "https://www.kriso.re.kr/board.es?mid=a10401000000&bid=0010",
+   "key": "/board.es?mid=a10401000000&bid=0010&act=view&list_no=1013goView('1013');returnfalse;",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-24"
+  },
+  {
+   "org_short": "KINAC",
+   "org": "한국원자력통제기술원",
+   "group": "원자력 안전",
+   "title": "2027년도 한국원자력통제기술원 정규직(연구직) 채용 공고(2026. 12. 23.~2027. 1. 6. 18:00)",
+   "board": "https://www.kinac.re.kr/board?menuId=MN0000000498&siteId=00002",
+   "key": "/board/view&linkId=LK0000019290&menuId=MN0000000498&schType=0&siteId=00002&schText=&schKeyword=",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-24"
+  }
+ ],
+ "errors": [],
  "excluded": [
   {
    "id": "IBS-alio308129",
@@ -2047,12 +2083,5 @@
   }
  ],
  "removed": [],
- "fail_since": {
-  "ADD applyin": "2026-12-23",
-  "KEIT 게시판": "2026-12-23",
-  "KOPTI 게시판": "2026-12-23",
-  "KRISO 게시판": "2026-12-23",
-  "KRISO공지 게시판": "2026-12-23",
-  "KTR applyin": "2026-12-23"
- }
+ "fail_since": {}
 }

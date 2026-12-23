@@ -48,6 +48,7 @@
   "/board.es?mid=a10401000000&bid=0010&act=view&list_no=1005goView('1005');returnfalse;",
   "/board.es?mid=a10401000000&bid=0010&act=view&list_no=1007goView('1007');returnfalse;",
   "/board.es?mid=a10401000000&bid=0010&act=view&list_no=1008goView('1008');returnfalse;",
+  "/board.es?mid=a10401000000&bid=0010&act=view&list_no=1013goView('1013');returnfalse;",
   "/board.es?mid=a10401000000&bid=0010&act=view&list_no=946goView('946');returnfalse;",
   "/board.es?mid=a10401000000&bid=0010&act=view&list_no=952goView('952');returnfalse;",
   "/menu.es?mid=a10402010000"
@@ -86,6 +87,7 @@
   "/board/view&linkId=LK0000019163&menuId=MN0000000498&schType=0&siteId=00002&schText=&schKeyword=",
   "/board/view&linkId=LK0000019164&menuId=MN0000000498&schType=0&siteId=00002&schText=&schKeyword=",
   "/board/view&linkId=LK0000019218&menuId=MN0000000498&schType=0&siteId=00002&schText=&schKeyword=",
+  "/board/view&linkId=LK0000019290&menuId=MN0000000498&schType=0&siteId=00002&schText=&schKeyword=",
   "/menu?menuId=MN0000000495",
   "/menu?menuId=MN0000000499"
  ],
