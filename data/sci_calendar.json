@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T11:58:21+09:00",
+ "updated_at": "2026-12-25T06:47:24+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1104,7 +1104,7 @@
    ],
    "start": "2026-12-09",
    "end": "2026-12-24",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307952",
    "source": "alio",
    "degree_note": "생명과학 연구클러스터(대전 본원) 11명. 박사후연구원 8명(박사 취득 5년 이내 또는 3개월 이내 취득 예정), 연구원 2명 학사 이상, 선임연구원 1명 박사 또는 석사 후 연구경력 5년 이상. 접수 12-24 18:00까지",
@@ -1130,7 +1130,7 @@
    ],
    "start": "2026-12-09",
    "end": "2026-12-24",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307963",
    "source": "alio",
    "degree_note": "연구직(부연구위원) 2개 분야 박사, 전문연구직(연구원) 7개 분야 석사 이상(일부 취득예정자 가능), 모두 계약직(위촉·대체인력), 공고문에는 행정직 모집 없음(ALIO 제목에만 행정직), 접수 12-24 11:00까지",
@@ -1320,6 +1320,32 @@
    "checked_at": "2026-12-16T09:44:40+09:00"
   },
   {
+   "id": "KRISO-alio308060",
+   "org": "선박해양플랜트연구소",
+   "org_short": "KRISO",
+   "group": "국책연구소",
+   "title": "2026년 하반기 비정규직(연수연구원, 계약직연구원) 공개채용",
+   "category": "박사후·연수연구원",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": [
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308060",
+   "source": "alio",
+   "degree_note": "박사후 연수연구원 5명(박사), 석사후 연수연구원 7명(석사, 최종 학력 초과 지원 불가), 계약직연구원 1명(석사 이상). 대전·울산·부산·목포·고성. 접수 12-28 18:00까지",
+   "evidence": "ALIO 상세, 공고문 PDF 1~2쪽 채용분야 표 학력 열, 접수기간",
+   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172743137",
+   "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
+   "checked_by": "claude",
+   "checked_at": "2026-12-16T09:44:40+09:00"
+  },
+  {
    "id": "KRISO-alio308062",
    "org": "선박해양플랜트연구소",
    "org_short": "KRISO",
@@ -1365,32 +1391,6 @@
    "source": "alio",
    "degree_note": "육아휴직 대체 3명(대전). 계약직연구원(AI 기반 해양데이터 활용) 석사 이상, 계약직행정원 일반행정 학사 이상, 보건관리 학사 이상+보건관리자 선임 자격(보건직은 캘린더 대상 밖). 접수 12-28 18:00까지",
    "evidence": "ALIO 상세, 공고문 PDF 1쪽 채용분야 표 학력·자격요건, 접수기간",
-   "checked_by": "claude",
-   "checked_at": "2026-12-16T09:44:40+09:00"
-  },
-  {
-   "id": "KRISO-alio308060",
-   "org": "선박해양플랜트연구소",
-   "org_short": "KRISO",
-   "group": "국책연구소",
-   "title": "2026년 하반기 비정규직(연수연구원, 계약직연구원) 공개채용",
-   "category": "박사후·연수연구원",
-   "job_types": [
-    "연구"
-   ],
-   "degrees": [
-    "석사",
-    "박사"
-   ],
-   "start": "2026-12-14",
-   "end": "2026-12-28",
-   "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308060",
-   "source": "alio",
-   "degree_note": "박사후 연수연구원 5명(박사), 석사후 연수연구원 7명(석사, 최종 학력 초과 지원 불가), 계약직연구원 1명(석사 이상). 대전·울산·부산·목포·고성. 접수 12-28 18:00까지",
-   "evidence": "ALIO 상세, 공고문 PDF 1~2쪽 채용분야 표 학력 열, 접수기간",
-   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172743137",
-   "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
    "checked_by": "claude",
    "checked_at": "2026-12-16T09:44:40+09:00"
   },
@@ -1917,16 +1917,7 @@
  ],
  "pending": [],
  "review_queue": [],
- "errors": [
-  "KTR applyin: <urlopen error timed out>",
-  "ADD applyin: <urlopen error timed out>",
-  "KEIT 게시판: <urlopen error timed out>",
-  "KIDA 게시판: <urlopen error timed out>",
-  "KRISO 게시판: <urlopen error timed out>",
-  "KRISO공지 게시판: <urlopen error timed out>",
-  "KINS 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
- ],
+ "errors": [],
  "excluded": [
   {
    "id": "IBS-alio308129",
@@ -2073,14 +2064,5 @@
   }
  ],
  "removed": [],
- "fail_since": {
-  "ADD applyin": "2026-12-24",
-  "KEIT 게시판": "2026-12-24",
-  "KIDA 게시판": "2026-12-24",
-  "KINS 게시판": "2026-12-24",
-  "KOPTI 게시판": "2026-12-24",
-  "KRISO 게시판": "2026-12-24",
-  "KRISO공지 게시판": "2026-12-24",
-  "KTR applyin": "2026-12-24"
- }
+ "fail_since": {}
 }
