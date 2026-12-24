@@ -1889,9 +1889,7 @@
    "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
    "checked_by": "claude",
    "checked_at": "2026-12-22T19:50:59+09:00"
-  }
- ],
- "pending": [
+  },
   {
    "id": "KINAC-alio308316",
    "org": "한국원자력통제기술원",
@@ -1902,40 +1900,23 @@
    "job_types": [
     "연구"
    ],
-   "degrees": null,
+   "degrees": [
+    "학사",
+    "석사"
+   ],
    "start": "2026-12-23",
    "end": "2027-01-06",
    "status": "접수 중",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308316",
    "source": "alio",
-   "reasons": [
-    "지원 학위 확인 필요"
-   ],
-   "found_at": "2026-12-24"
+   "degree_note": "신입 연구직(원자력통제) 4명, 이공계 학사·석사(2027년 2월 취득 예정 포함), 대전. 공인영어 TOEIC 750 등 이상. 임용 2027-03-01(3명)·05-16(1명). 접수 1-6 18:00까지",
+   "evidence": "ALIO 상세 학력정보(대졸·석사)·응시자격, 첨부 공고문 PDF 1쪽 채용분야 및 채용인원 표(요구학력 학사, 석사), 누리집 게시판 제목의 접수 시각",
+   "checked_by": "claude",
+   "checked_at": "2026-12-24T09:23:50+09:00"
   }
  ],
- "review_queue": [
-  {
-   "org_short": "KRISO",
-   "org": "선박해양플랜트연구소",
-   "group": "국책연구소",
-   "title": "새글 AI완전자율운항선박 기술개발사업 통합사업단 계약직 채용 공고(2차)",
-   "board": "https://www.kriso.re.kr/board.es?mid=a10401000000&bid=0010",
-   "key": "/board.es?mid=a10401000000&bid=0010&act=view&list_no=1013goView('1013');returnfalse;",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-24"
-  },
-  {
-   "org_short": "KINAC",
-   "org": "한국원자력통제기술원",
-   "group": "원자력 안전",
-   "title": "2027년도 한국원자력통제기술원 정규직(연구직) 채용 공고(2026. 12. 23.~2027. 1. 6. 18:00)",
-   "board": "https://www.kinac.re.kr/board?menuId=MN0000000498&siteId=00002",
-   "key": "/board/view&linkId=LK0000019290&menuId=MN0000000498&schType=0&siteId=00002&schText=&schKeyword=",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-24"
-  }
- ],
+ "pending": [],
+ "review_queue": [],
  "errors": [],
  "excluded": [
   {
