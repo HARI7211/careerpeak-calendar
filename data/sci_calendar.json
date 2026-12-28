@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T11:40:33+09:00",
+ "updated_at": "2026-12-29T06:46:10+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1282,7 +1282,7 @@
    ],
    "start": "2026-12-11",
    "end": "2026-12-28",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307657",
    "source": "alio",
    "degree_note": "박사후연구원 1명(기하학 수리물리), 박사학위 취득 후 5년 이내 또는 임용예정일(2027-03-01) 기준 3개월 이내 취득 예정자, 포항",
@@ -1311,7 +1311,7 @@
    ],
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308057",
    "source": "alio",
    "degree_note": "정규직 연구직 선임급 4개 분야 박사(또는 석사+경력 7년, SCI 실적), 연구직 원급 4개 분야 석사 이상(어학성적), 기술직 원급 1개 분야 학사 이상, 행정직 원급 3개 분야(가스·위험물 안전관리, 자격·경력 필요) 학사 이상, 무기계약직 관리원 일반행정 3명 학사 이상(청년). 총 15명, 대전·울산·부산·거제·목포. 접수 12-28 18:00까지",
@@ -1335,7 +1335,7 @@
    ],
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308060",
    "source": "alio",
    "degree_note": "박사후 연수연구원 5명(박사), 석사후 연수연구원 7명(석사, 최종 학력 초과 지원 불가), 계약직연구원 1명(석사 이상). 대전·울산·부산·목포·고성. 접수 12-28 18:00까지",
@@ -1363,7 +1363,7 @@
    ],
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308061",
    "source": "alio",
    "degree_note": "육아휴직 대체 3명(대전). 계약직연구원(AI 기반 해양데이터 활용) 석사 이상, 계약직행정원 일반행정 학사 이상, 보건관리 학사 이상+보건관리자 선임 자격(보건직은 캘린더 대상 밖). 접수 12-28 18:00까지",
@@ -1386,7 +1386,7 @@
    ],
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308062",
    "source": "alio",
    "degree_note": "체험형 청년인턴 인턴행정원 2명(울산 1, 강원 고성 1), 행정업무 지원, 전공 무관 학사(요구 학위를 넘는 학위 취득·과정 중인 자 지원 불가). 접수 12-28 18:00까지",
@@ -1410,7 +1410,7 @@
    ],
    "start": "2026-12-04",
    "end": "2026-12-28",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307835",
    "source": "alio",
    "degree_note": "PM(공공기술단장·양자기술단장·에너지·환경단장) 초빙 3명, 박사+연구(행정)경력 15년 이상 또는 석사+20년 이상, 임기 2년. 접수 12-28 17:00까지(이메일)",
@@ -1564,33 +1564,6 @@
    "checked_at": "2026-11-09T15:03:29+09:00"
   },
   {
-   "id": "KISTEP-alio308113",
-   "org": "한국과학기술기획평가원",
-   "org_short": "KISTEP",
-   "group": "사업발주·싱크탱크",
-   "title": "재정투자분석본부 연구개발평가센터 육아휴직 대체인력 채용 공고",
-   "category": "비정규·기타",
-   "job_types": [
-    "연구"
-   ],
-   "degrees": [
-    "학사",
-    "석사",
-    "박사"
-   ],
-   "start": "2026-12-16",
-   "end": "2026-12-31",
-   "status": "접수 중",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308113",
-   "source": "alio",
-   "degree_note": "위촉연구직 1명(재정투자분석본부 연구개발평가센터 육아휴직 대체, 충북 음성), 이공계·도시·인문사회 계열 학사 이상, 국가연구개발사업 평가 운영 지원. 접수 12-31 14:00까지(이메일)",
-   "evidence": "ALIO 상세, 공고문 PDF 1쪽 채용분야·지원자격, 4 접수기간, 직무기술서 PDF 학위 칸",
-   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172458181",
-   "column_title": "기술사업화·기술기획 직무란? R&D 밖에서 연구 경력을 살리는 길",
-   "checked_by": "claude",
-   "checked_at": "2026-12-18T09:05:20+09:00"
-  },
-  {
    "id": "KISTEP-alio308098",
    "org": "한국과학기술기획평가원",
    "org_short": "KISTEP",
@@ -1616,6 +1589,33 @@
    "column_title": "기술사업화·기술기획 직무란? R&D 밖에서 연구 경력을 살리는 길",
    "checked_by": "claude",
    "checked_at": "2026-12-16T09:44:40+09:00"
+  },
+  {
+   "id": "KISTEP-alio308113",
+   "org": "한국과학기술기획평가원",
+   "org_short": "KISTEP",
+   "group": "사업발주·싱크탱크",
+   "title": "재정투자분석본부 연구개발평가센터 육아휴직 대체인력 채용 공고",
+   "category": "비정규·기타",
+   "job_types": [
+    "연구"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-16",
+   "end": "2026-12-31",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308113",
+   "source": "alio",
+   "degree_note": "위촉연구직 1명(재정투자분석본부 연구개발평가센터 육아휴직 대체, 충북 음성), 이공계·도시·인문사회 계열 학사 이상, 국가연구개발사업 평가 운영 지원. 접수 12-31 14:00까지(이메일)",
+   "evidence": "ALIO 상세, 공고문 PDF 1쪽 채용분야·지원자격, 4 접수기간, 직무기술서 PDF 학위 칸",
+   "column_url": "https://www.careerpeak.co.kr/66/?bmode=view&idx=172458181",
+   "column_title": "기술사업화·기술기획 직무란? R&D 밖에서 연구 경력을 살리는 길",
+   "checked_by": "claude",
+   "checked_at": "2026-12-18T09:05:20+09:00"
   },
   {
    "id": "IBS-alio308133",
@@ -1939,8 +1939,81 @@
    "checked_at": "2026-12-22T19:50:59+09:00"
   }
  ],
- "pending": [],
- "review_queue": [],
+ "pending": [
+  {
+   "id": "IBS-alio308396",
+   "org": "기초과학연구원",
+   "org_short": "IBS",
+   "group": "국책연구소",
+   "title": "2026-14회 의생명 및 화학 연구클러스터(시냅스 뇌질환 연구단) 박사후연구원 채용 공고",
+   "category": "박사후·연수연구원",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-29",
+   "end": "2027-01-13",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308396",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-29"
+  },
+  {
+   "id": "IITP-alio308418",
+   "org": "정보통신기획평가원",
+   "org_short": "IITP",
+   "group": "사업발주·싱크탱크",
+   "title": "2026년 정보통신기획평가원 직원채용(전문위원(정보보안전문가)) 공고",
+   "category": "기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-29",
+   "end": "2027-01-13",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308418",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-29"
+  }
+ ],
+ "review_queue": [
+  {
+   "org_short": "KCL",
+   "org": "한국건설생활환경시험연구원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "한국건설생활환경시험연구원 일반계약직 모집(충남) - 01월 04일 접수마감",
+   "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
+   "key": "./view.do?menuid=001016006001&boardtypeid=88&boardid=87477",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-29"
+  },
+  {
+   "org_short": "KCL",
+   "org": "한국건설생활환경시험연구원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "한국건설생활환경시험연구원 과제계약직 모집(전남,인천,충북) - 01월 04일 접수마감",
+   "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
+   "key": "./view.do?menuid=001016006001&boardtypeid=88&boardid=87465",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-29"
+  },
+  {
+   "org_short": "KCL",
+   "org": "한국건설생활환경시험연구원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "한국건설생활환경시험연구원 일반계약직 모집(서울,충북) - 01월 04일 접수마감",
+   "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
+   "key": "./view.do?menuid=001016006001&boardtypeid=88&boardid=87464",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-29"
+  }
+ ],
  "errors": [],
  "excluded": [
   {

@@ -148,6 +148,9 @@
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87304",
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87331",
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87354",
+  "./view.do?menuid=001016006001&boardtypeid=88&boardid=87464",
+  "./view.do?menuid=001016006001&boardtypeid=88&boardid=87465",
+  "./view.do?menuid=001016006001&boardtypeid=88&boardid=87477",
   "/site/program/board/basicboard/list.do?boardtypeid=14&menuid=001016006003",
   "/site/program/board/basicboard/list.do?boardtypeid=4&menuid=001016006004&searchcategory=채용"
  ],
@@ -180,6 +183,7 @@
   "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2234",
   "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2236",
   "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2238",
+  "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2239",
   "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2241"
  ],
  "KISTEP": [
