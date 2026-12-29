@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T13:28:02+09:00",
+ "updated_at": "2026-12-30T07:55:23+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1434,7 +1434,7 @@
    "degrees": [],
    "start": "2026-12-14",
    "end": "2026-12-29",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=307969",
    "source": "alio",
    "degree_note": "학력 요건 없음. 광과학연구클러스터(GIST 광주) 4명: 체험형 청년인턴 3명(연구행정 보조 2, 실험동물 사육·연구활동 보조 1, 만 19~34세), 보조직(고령직원, 만 60~64세) 연구행정 보조 1명",
@@ -1460,7 +1460,7 @@
    ],
    "start": "2026-12-14",
    "end": "2026-12-29",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://www.ibs.re.kr/prog/recruit/kor/sub04_01/view.do?pageIndex=1&idx=2227",
    "source": "board",
    "degree_note": "광과학연구클러스터(GIST 광주) 5명: 박사후연구원 3명(양자변환 연구단, 박사 취득 5년 이내 또는 3개월 내 취득 예정), 연구원 1명·연구기술원 1명(마이크로바이옴-체-뇌 생리학 연구단, 생명과학 관련 학사 이상). ALIO 진행중 목록에는 없어 IBS 국문 게시판으로 넣음. 접수 12-29 16:00까지(이메일)",
@@ -1484,7 +1484,7 @@
    "degrees": [],
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://katech.recruiter.co.kr/career/jobs/137467",
    "source": "board",
    "degree_note": "연구별정 13개 분야(SDV·자율주행·데이터·전기구동·배터리·수소·신뢰성 등, 천안·판교·창원·시흥·광주) 학사 이상(일부 석사 우대), 행정별정 1개 분야(산업인력개발실 교육훈련 사업 운영 지원, 천안) 전문학사 이상으로 표기. 지원자격 6)에 「공고에 기재된 전공 및 학위는 참조사항으로, 타 전공 및 학위자 지원가능」이라 11-18 공고와 같이 학력 무관으로 둠. 1년 단위 계약, 접수 12-29 12:00까지",
@@ -1508,7 +1508,7 @@
    ],
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308095",
    "source": "alio",
    "degree_note": "PM(ICT·융합연구단장) 초빙 재공고 1명(대전), 박사+연구(행정)경력 15년 이상 또는 석사+20년 이상, 임기 2년. 접수 12-29 17:00까지(이메일)",
@@ -2076,29 +2076,50 @@
    "key": "./view.do?menuid=001016006001&boardtypeid=88&boardid=87492",
    "reason": "누리집 게시판 새 글",
    "found_at": "2026-12-29"
+  },
+  {
+   "org_short": "KEIT",
+   "org": "한국산업기술기획평가원",
+   "group": "사업발주·싱크탱크",
+   "title": "새글 2027년 상반기 AI 체험형 청년인턴 채용공고",
+   "board": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046",
+   "key": "goView('129043');returnfalse;",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-30"
+  },
+  {
+   "org_short": "KEIT",
+   "org": "한국산업기술기획평가원",
+   "group": "사업발주·싱크탱크",
+   "title": "새글 2027년 상반기 관리운영직(사무, 시설(전기)) 및 대체인력(사무, 비서) 채용공고",
+   "board": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046",
+   "key": "goView('129042');returnfalse;",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-30"
+  },
+  {
+   "org_short": "KEIT",
+   "org": "한국산업기술기획평가원",
+   "group": "사업발주·싱크탱크",
+   "title": "새글 2027년 상반기 일반직 신입직원 채용공고",
+   "board": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046",
+   "key": "goView('129041');returnfalse;",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-30"
+  },
+  {
+   "org_short": "KCL",
+   "org": "한국건설생활환경시험연구원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "한국건설생활환경시험연구원 일반계약직 모집(강원) - 01월 04일 접수마감",
+   "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
+   "key": "./view.do?menuid=001016006001&boardtypeid=88&boardid=87500",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-30"
   }
  ],
- "errors": [
-  "KTR applyin: <urlopen error timed out>",
-  "ADD applyin: <urlopen error timed out>",
-  "KEIT 게시판: <urlopen error timed out>",
-  "KIDA 게시판: Remote end closed connection without response",
-  "KRISO 게시판: <urlopen error timed out>",
-  "KRISO공지 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
- ],
+ "errors": [],
  "excluded": [
-  {
-   "id": "IBS-alio308129",
-   "org": "기초과학연구원",
-   "org_short": "IBS",
-   "title": "2026-9회 광과학연구클러스터 연구직 채용 공고",
-   "end": "2026-12-29",
-   "url": "https://job.alio.go.kr/recruitview.do?idx=308129",
-   "reason": "12-16에 IBS 국문 게시판으로 넣은 IBS-board-2026-12-14-2227(같은 2026-9회 광과학연구클러스터 연구직 공고, 5명·12-29 마감)과 겹침",
-   "excluded_by": "claude",
-   "excluded_at": "2026-12-18T09:05:20+09:00"
-  },
   {
    "id": "IBS-rec137429",
    "org": "기초과학연구원",
@@ -2233,13 +2254,5 @@
   }
  ],
  "removed": [],
- "fail_since": {
-  "ADD applyin": "2026-12-29",
-  "KEIT 게시판": "2026-12-29",
-  "KIDA 게시판": "2026-12-29",
-  "KOPTI 게시판": "2026-12-29",
-  "KRISO 게시판": "2026-12-29",
-  "KRISO공지 게시판": "2026-12-29",
-  "KTR applyin": "2026-12-29"
- }
+ "fail_since": {}
 }

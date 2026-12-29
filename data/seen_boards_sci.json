@@ -23,6 +23,9 @@
   "goView('128115');returnfalse;",
   "goView('128116');returnfalse;",
   "goView('128123');returnfalse;",
+  "goView('129041');returnfalse;",
+  "goView('129042');returnfalse;",
+  "goView('129043');returnfalse;",
   "사업공고 아이콘 사업공고|"
  ],
  "KIDA": [
@@ -152,6 +155,7 @@
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87465",
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87477",
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87492",
+  "./view.do?menuid=001016006001&boardtypeid=88&boardid=87500",
   "/site/program/board/basicboard/list.do?boardtypeid=14&menuid=001016006003",
   "/site/program/board/basicboard/list.do?boardtypeid=4&menuid=001016006004&searchcategory=채용"
  ],
@@ -174,6 +178,7 @@
   "/kor/sub04_04_04.do",
   "/kor/sub04_09_02.do",
   "/kor/sub04_10.do",
+  "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2203",
   "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2225",
   "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2227",
   "/prog/recruit/kor/sub04_01/view.do&searchCondition=&searchKeyword=&idx=2228",
