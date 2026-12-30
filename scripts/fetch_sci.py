@@ -218,7 +218,7 @@ def main():
     out = {"version": 1, "updated_at": now.isoformat(timespec="seconds"), "month": now.strftime("%Y-%m"),
            "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
            "items": pub, "pending": pend, "review_queue": old_q + queue, "errors": errors, "excluded": excl,
-           "removed": removed_log(prev, published, pub, today, now), "fail_since": fail_since(prev, errors, today)}
+           "removed": removed_log(prev, published, pub, today, now, {i["id"] for i in pend} | {i["id"] for i in excl}), "fail_since": fail_since(prev, errors, today)}
     json.dump(out, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"sci items {len(pub)}, pending {len(pend)}, review_queue +{len(queue)}, errors {len(errors)}, excluded {len(excl)}")
     for e in errors:

@@ -124,13 +124,16 @@ def carry_pending(prev_pending, ids, today, failed):
     return [i for k, i in prev_pending.items() if k not in ids and (not i.get("end") or i["end"] >= today) and failed(i)]
 
 
-def removed_log(prev, published, pub, today, now):
-    """마감 전인데 출처 목록에서 없어져 뺀 공고를 30일 남긴다. 점검 때 기관이 정말 내렸는지 본다(checked 표시가 붙으면 끝)."""
-    ids = {i["id"] for i in pub}
+def removed_log(prev, published, pub, today, now, still=()):
+    """마감 전인데 출처 목록에서 없어져 뺀 공고를 30일 남긴다. 점검 때 기관이 정말 내렸는지 본다(checked 표시가 붙으면 끝).
+    still: 이번에 확인 대기·제외에 남은 공고 id. 2026-12-30 확인 대기였던 KIMM-25가 06:54 수집에서 fairy 목록에 잠깐 빠져
+    흔적 없이 지워졌다(09:57 다시 수집하니 돌아옴). 그래서 확인 대기 공고가 사라진 것도 여기에 남긴다."""
+    ids = {i["id"] for i in pub} | set(still)
     limit = (now - timedelta(days=30)).strftime("%Y-%m-%d")
     log = [r for r in prev.get("removed", []) if r["removed_at"] >= limit and r["item"]["id"] not in ids]
     have = {r["item"]["id"] for r in log}
-    for i in published.values():
+    cand = list(published.values()) + [i for i in prev.get("pending", []) if i["id"] not in published]
+    for i in cand:
         if i["id"] not in ids and i["id"] not in have and (not i.get("end") or i["end"] >= today):
             log.append({"removed_at": today, "item": i})
     return log

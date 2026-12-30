@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T07:55:23+09:00",
+ "updated_at": "2026-12-30T09:58:54+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1766,6 +1766,57 @@
    "evidence": "공고문 jpg 모집부문 및 자격요건 표·원서접수(접수기간 2027-01-04 24:00), 게시판 등록일 12-28"
   },
   {
+   "org": "한국건설생활환경시험연구원",
+   "org_short": "KCL",
+   "group": "전문연구소·시험기관·국방",
+   "source": "board",
+   "id": "KCL-board-2026-12-29-87492",
+   "title": "한국건설생활환경시험연구원 과제계약직 모집(서울) - 01월 04일 접수마감",
+   "category": "비정규·기타",
+   "job_types": [
+    "기술",
+    "행정"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "status": "접수 중",
+   "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=87492",
+   "degree_note": "과제계약직 정밀화학센터(서울 가산), 어린이활동공간 환경유해인자 시험업무 지원과 과제 행정업무 지원, 학사 이상·화학·환경 관련 전공, 운전면허 필요. 계약 체결일~2027-12-31, 2027년 2월 졸업 예정자 지원 가능, 이메일 접수 1-4 24:00까지",
+   "evidence": "공고문 jpg 모집부문 및 자격요건 표·원서접수(접수기간 2027. 01. 04.(월) (~24:00)), 게시판 등록일 12-29",
+   "checked_by": "claude",
+   "checked_at": "2026-12-30T10:04:27+09:00"
+  },
+  {
+   "org": "한국건설생활환경시험연구원",
+   "org_short": "KCL",
+   "group": "전문연구소·시험기관·국방",
+   "source": "board",
+   "id": "KCL-board-2026-12-29-87500",
+   "title": "한국건설생활환경시험연구원 일반계약직 모집(강원) - 01월 04일 접수마감",
+   "category": "비정규·기타",
+   "job_types": [
+    "기술"
+   ],
+   "degrees": [
+    "학사",
+    "석사",
+    "박사"
+   ],
+   "start": "2026-12-29",
+   "end": "2027-01-04",
+   "status": "접수 중",
+   "url": "https://www.kcl.re.kr/site/program/board/basicboard/view.do?menuid=001016006001&pagesize=10&boardtypeid=88&boardid=87500",
+   "degree_note": "일반계약직 중부센터(강원 춘천), 아스콘 분야 용역 사업 시험평가 업무 지원과 신규용역·수익사업 수행 지원, 전문학사 이상·전공 무관(KS Q ISO/IEC 17025 교육이수자·춘천 인근 거주자 우대). 계약 1년, 2027년 2월 졸업자까지 지원 가능, 이메일 접수 1-4 24:00까지",
+   "evidence": "공고문 jpg 모집부문 및 자격요건 표·원서접수(접수기간 2027. 01. 04.(월) (~24:00)), 게시판 등록일 12-29",
+   "checked_by": "claude",
+   "checked_at": "2026-12-30T10:04:27+09:00"
+  },
+  {
    "id": "KETEP-alio308166",
    "org": "한국에너지기술평가원",
    "org_short": "KETEP",
@@ -2063,61 +2114,74 @@
    "column_title": "포닥 vs 취업, 이공계 박사가 따질 기간·고용형태·지원 시한",
    "checked_by": "claude",
    "checked_at": "2026-12-22T19:50:59+09:00"
+  },
+  {
+   "org": "한국산업기술기획평가원",
+   "org_short": "KEIT",
+   "group": "사업발주·싱크탱크",
+   "source": "board",
+   "id": "KEIT-board-2027-01-07-129041",
+   "title": "2027년 상반기 일반직 신입직원 채용공고",
+   "category": "정규직",
+   "job_types": [
+    "기술",
+    "행정"
+   ],
+   "degrees": [],
+   "start": "2027-01-07",
+   "end": "2027-01-21",
+   "status": "접수 전",
+   "url": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046&act=view&list_no=129041",
+   "degree_note": "일반직 신입 정규직 17명: 경영기획 3, 기술금융 1, AI·정보화 4, R&D 기획평가 기계 2·전자 4·화학 2, 보훈전형 R&D 기획평가 기계/전자 1. 대구/대전. 지원자격 학력 「제한 없음」(졸업 예정자 가능, 재·휴학생 불가). 접수 1-7~1-21 14시, 채용 홈페이지 keit.ai-recruit.kr",
+   "evidence": "게시판 글(등록 2026-12-29, 접수 2027.1.7~1.21 14시), 첨부 공고문 PDF 1 채용분야 및 인원 표, 3 지원자격 학력 칸, 원서접수 접수기간",
+   "checked_by": "claude",
+   "checked_at": "2026-12-30T10:04:27+09:00"
+  },
+  {
+   "org": "한국산업기술기획평가원",
+   "org_short": "KEIT",
+   "group": "사업발주·싱크탱크",
+   "source": "board",
+   "id": "KEIT-board-2027-01-07-129042",
+   "title": "2027년 상반기 관리운영직(사무, 시설(전기)) 및 대체인력(사무, 비서) 채용공고",
+   "category": "비정규·기타",
+   "job_types": [
+    "행정"
+   ],
+   "degrees": [],
+   "start": "2027-01-07",
+   "end": "2027-01-21",
+   "status": "접수 전",
+   "url": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046&act=view&list_no=129042",
+   "degree_note": "관리운영직 업무지원직 사무 3명(무기계약직, 대구/대전), 운영직 시설(전기) 1명(무기계약직, 대구), 대체인력 사무 1명·비서 1명(기간제, 대구). 시설(전기)는 시설관리 분야로 사무 분야와 함께 실림. 학력 「제한 없음」(졸업 예정자 가능, 재·휴학생 불가). 접수 1-7~1-21 14시",
+   "evidence": "게시판 글(등록 2026-12-29), 첨부 공고문 PDF 1 채용분야 및 인원 표, 지원자격 학력 칸, 원서접수 접수기간",
+   "checked_by": "claude",
+   "checked_at": "2026-12-30T10:04:27+09:00"
+  },
+  {
+   "org": "한국산업기술기획평가원",
+   "org_short": "KEIT",
+   "group": "사업발주·싱크탱크",
+   "source": "board",
+   "id": "KEIT-board-2027-01-07-129043",
+   "title": "2027년 상반기 AI 체험형 청년인턴 채용공고",
+   "category": "인턴·연수",
+   "job_types": [
+    "기술"
+   ],
+   "degrees": [],
+   "start": "2027-01-07",
+   "end": "2027-01-21",
+   "status": "접수 전",
+   "url": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046&act=view&list_no=129043",
+   "degree_note": "체험형 청년인턴 AI·정보화 지원 4명(기간제, 대전, 2027.5.24~11.23 6개월, 정규직 전환 불가). 만 19~34세, 학력 「제한 없음」(재·휴학생 지원 가능). 접수 1-7~1-21 14시",
+   "evidence": "게시판 글(등록 2026-12-29), 첨부 공고문 PDF 1 채용분야 및 인원, 2 채용조건, 3 지원자격 학력 칸, 원서접수 접수기간",
+   "checked_by": "claude",
+   "checked_at": "2026-12-30T10:04:27+09:00"
   }
  ],
  "pending": [],
- "review_queue": [
-  {
-   "org_short": "KCL",
-   "org": "한국건설생활환경시험연구원",
-   "group": "전문연구소·시험기관·국방",
-   "title": "한국건설생활환경시험연구원 과제계약직 모집(서울) - 01월 04일 접수마감",
-   "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
-   "key": "./view.do?menuid=001016006001&boardtypeid=88&boardid=87492",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-29"
-  },
-  {
-   "org_short": "KEIT",
-   "org": "한국산업기술기획평가원",
-   "group": "사업발주·싱크탱크",
-   "title": "새글 2027년 상반기 AI 체험형 청년인턴 채용공고",
-   "board": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046",
-   "key": "goView('129043');returnfalse;",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-30"
-  },
-  {
-   "org_short": "KEIT",
-   "org": "한국산업기술기획평가원",
-   "group": "사업발주·싱크탱크",
-   "title": "새글 2027년 상반기 관리운영직(사무, 시설(전기)) 및 대체인력(사무, 비서) 채용공고",
-   "board": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046",
-   "key": "goView('129042');returnfalse;",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-30"
-  },
-  {
-   "org_short": "KEIT",
-   "org": "한국산업기술기획평가원",
-   "group": "사업발주·싱크탱크",
-   "title": "새글 2027년 상반기 일반직 신입직원 채용공고",
-   "board": "https://www.keit.re.kr/board.es?mid=a10307020000&bid=0046",
-   "key": "goView('129041');returnfalse;",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-30"
-  },
-  {
-   "org_short": "KCL",
-   "org": "한국건설생활환경시험연구원",
-   "group": "전문연구소·시험기관·국방",
-   "title": "한국건설생활환경시험연구원 일반계약직 모집(강원) - 01월 04일 접수마감",
-   "board": "https://www.kcl.re.kr/site/program/board/basicboard/list.do?boardtypeid=88&menuid=001016006001",
-   "key": "./view.do?menuid=001016006001&boardtypeid=88&boardid=87500",
-   "reason": "누리집 게시판 새 글",
-   "found_at": "2026-12-30"
-  }
- ],
+ "review_queue": [],
  "errors": [],
  "excluded": [
   {
