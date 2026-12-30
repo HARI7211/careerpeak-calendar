@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-30T09:57:12+09:00",
+ "updated_at": "2026-12-30T10:53:57+09:00",
  "month": "2026-12",
  "note": "캘린더는 items만 띄운다. items = 클로드가 공고 원문으로 학위·직군을 확인해 공개한 것(checked_by 있음). pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글(확인 전). errors = 열리지 않은 출처(클로드가 다른 길로 확인). excluded = 클로드가 점검에서 뺀 공고(다시 수집하지 않음).",
  "items": [
@@ -675,7 +675,7 @@
    ],
    "start": "2026-12-16",
    "end": "2026-12-30",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://kimm.fairy.im/announcement/detail/24",
    "source": "fairy",
    "degree_note": "상근위촉연구원(별정직) 1명, AI Agent 데이터 기술(산업기계DX연구실, 대전), 학사 이상, 육아휴직 대체(2027-02-01~2029-01-19). 접수 12-30 10:00까지",
@@ -1012,8 +1012,12 @@
  ],
  "pending": [],
  "review_queue": [],
- "errors": [],
+ "errors": [
+  "KARI: <urlopen error timed out>"
+ ],
  "excluded": [],
  "removed": [],
- "fail_since": {}
+ "fail_since": {
+  "KARI": "2026-12-30"
+ }
 }
