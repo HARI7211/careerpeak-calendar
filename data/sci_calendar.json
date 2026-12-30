@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T12:05:05+09:00",
+ "updated_at": "2026-12-31T06:46:11+09:00",
  "month": "2026-12",
  "note": "정출연 밖 과학기술 공공기관 28곳(data/orgs_sci.json). 캘린더는 items만 띄운다. items = 클로드가 원문으로 확인해 공개한 것. pending = 자동 수집했지만 확인 전. review_queue = 누리집 게시판 새 글. errors = 열리지 않은 출처. excluded = 클로드가 점검에서 뺀 공고. 브라우저로만 열리는 곳은 클로드 점검이 보탠다.",
  "items": [
@@ -1532,7 +1532,7 @@
    "degrees": [],
    "start": "2026-12-15",
    "end": "2026-12-30",
-   "status": "접수 중",
+   "status": "마감",
    "url": "https://job.alio.go.kr/recruitview.do?idx=308085",
    "source": "alio",
    "degree_note": "학력 요건 없음(분야별 자격무관, 기술-1은 방사선안전관리자 자격 필수). 위촉 행정직 2(대전), 위촉 기술직 3(방사선안전관리·시설물 유지관리·연구 인프라 관리, 대전·포항), 육아휴직 대체. 보조직 1명은 만 60~64세 과학도서관 운영 지원. 접수 12-30 18:00까지",
@@ -2180,29 +2180,103 @@
    "checked_at": "2026-12-30T10:04:27+09:00"
   }
  ],
- "pending": [],
- "review_queue": [],
- "errors": [
-  "KTR applyin: <urlopen error timed out>",
-  "ADD applyin: <urlopen error timed out>",
-  "KEIT 게시판: <urlopen error timed out>",
-  "KIDA 게시판: Remote end closed connection without response",
-  "KRISO 게시판: <urlopen error timed out>",
-  "KRISO공지 게시판: <urlopen error timed out>",
-  "KOPTI 게시판: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
- ],
- "excluded": [
+ "pending": [
   {
-   "id": "IBS-rec137429",
-   "org": "기초과학연구원",
-   "org_short": "IBS",
-   "title": "2026-8회 기초과학연구원 별정직 채용",
-   "end": "2026-12-30",
-   "url": "https://ibs.recruiter.co.kr/career/jobs/137429",
-   "reason": "IBS-alio308085와 같은 공고(겹침)",
-   "excluded_by": "claude",
-   "excluded_at": "2026-12-22T20:15:29+09:00"
+   "id": "KIRAMS-alio308507",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "group": "국책연구소",
+   "title": "별정직 직원모집 공고(소화기내과)",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-30",
+   "end": "2027-01-14",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308507",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-31"
   },
+  {
+   "id": "KIRAMS-rec138820",
+   "org": "한국원자력의학원",
+   "org_short": "KIRAMS",
+   "group": "국책연구소",
+   "title": "별정직 직원모집 공고(소화기내과)",
+   "category": "비정규·기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-30",
+   "end": "2027-01-14",
+   "status": "접수 중",
+   "url": "https://kirams.recruiter.co.kr/career/jobs/138820",
+   "source": "recruiter",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-31"
+  },
+  {
+   "id": "KIDA-alio308527",
+   "org": "한국국방연구원",
+   "org_short": "KIDA",
+   "group": "사업발주·싱크탱크",
+   "title": "한국국방연구원 2027년도 정기 1차 채용공고",
+   "category": "기타",
+   "job_types": [],
+   "degrees": null,
+   "start": "2026-12-30",
+   "end": "2027-01-15",
+   "status": "접수 중",
+   "url": "https://job.alio.go.kr/recruitview.do?idx=308527",
+   "source": "alio",
+   "reasons": [
+    "지원 학위 확인 필요",
+    "종류 분류 안 됨",
+    "직군 제목에 없음"
+   ],
+   "found_at": "2026-12-31"
+  }
+ ],
+ "review_queue": [
+  {
+   "org_short": "KIDA",
+   "org": "한국국방연구원",
+   "group": "사업발주·싱크탱크",
+   "title": "2027년도 정기 1차 채용공고",
+   "board": "https://www.kida.re.kr/frt/board/frtNormalBoard.do?sidx=1125&depth=2",
+   "key": "goDetail(919)",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-31"
+  },
+  {
+   "org_short": "KIDA",
+   "org": "한국국방연구원",
+   "group": "사업발주·싱크탱크",
+   "title": "2027년도 정기 1차 채용공고",
+   "board": "https://www.kida.re.kr/frt/board/frtNormalBoard.do?sidx=1125&depth=2",
+   "key": "goDetail(919);",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-31"
+  },
+  {
+   "org_short": "KOPTI",
+   "org": "한국광기술원",
+   "group": "전문연구소·시험기관·국방",
+   "title": "임원 수행기사 계약직 채용",
+   "board": "https://www.kopti.re.kr/ko/notice/employ.do",
+   "key": "pf_DetailMove('3544')",
+   "reason": "누리집 게시판 새 글",
+   "found_at": "2026-12-31"
+  }
+ ],
+ "errors": [],
+ "excluded": [
   {
    "id": "KIRAMS-rec127013",
    "org": "한국원자력의학원",
@@ -2326,13 +2400,5 @@
   }
  ],
  "removed": [],
- "fail_since": {
-  "ADD applyin": "2026-12-30",
-  "KEIT 게시판": "2026-12-30",
-  "KIDA 게시판": "2026-12-30",
-  "KOPTI 게시판": "2026-12-30",
-  "KRISO 게시판": "2026-12-30",
-  "KRISO공지 게시판": "2026-12-30",
-  "KTR applyin": "2026-12-30"
- }
+ "fail_since": {}
 }

@@ -31,6 +31,8 @@
  "KIDA": [
   "goDetail(912)",
   "goDetail(912);",
+  "goDetail(919)",
+  "goDetail(919);",
   "urlRamify('01','01','N','','1561','3',this)",
   "채용비리신고 바로가기|"
  ],
@@ -126,6 +128,7 @@
   "pf_DetailMove('3453')",
   "pf_DetailMove('3475')",
   "pf_DetailMove('3494')",
+  "pf_DetailMove('3544')",
   "계약직 채용 안내|",
   "일반직 채용 안내|"
  ],
