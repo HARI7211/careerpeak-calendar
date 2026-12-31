@@ -112,7 +112,8 @@
   "/notice/employment.php?sp=%26sp%5B%5D%3D1%26sp%5B%5D%3D2%26sp%5B%5D%3D3&pn=1&st=&at=view&idx=148424",
   "/notice/employment.php?sp=%26sp%5B%5D%3D1%26sp%5B%5D%3D2%26sp%5B%5D%3D3&pn=1&st=&at=view&idx=148425",
   "/notice/employment.php?sp=%26sp%5B%5D%3D1%26sp%5B%5D%3D2%26sp%5B%5D%3D3&pn=1&st=&at=view&idx=148471",
-  "/notice/employment.php?sp=%26sp%5B%5D%3D1%26sp%5B%5D%3D2%26sp%5B%5D%3D3&pn=1&st=&at=view&idx=148472"
+  "/notice/employment.php?sp=%26sp%5B%5D%3D1%26sp%5B%5D%3D2%26sp%5B%5D%3D3&pn=1&st=&at=view&idx=148472",
+  "/notice/employment.php?sp=%26sp%5B%5D%3D1%26sp%5B%5D%3D2%26sp%5B%5D%3D3&pn=1&st=&at=view&idx=148507"
  ],
  "KOPTI": [
   "pf_DetailMove('3173')",
@@ -159,6 +160,7 @@
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87477",
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87492",
   "./view.do?menuid=001016006001&boardtypeid=88&boardid=87500",
+  "./view.do?menuid=001016006001&boardtypeid=88&boardid=87555",
   "/site/program/board/basicboard/list.do?boardtypeid=14&menuid=001016006003",
   "/site/program/board/basicboard/list.do?boardtypeid=4&menuid=001016006004&searchcategory=채용"
  ],
