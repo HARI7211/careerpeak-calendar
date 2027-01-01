@@ -73,6 +73,7 @@
  "KINS": [
   "/recru-bord/1041380",
   "/recru-bord/1043600",
+  "/recru-bord/1043800",
   "goPostUrl('/recru-bord/1037280','','','','','','');",
   "goPostUrl('/recru-bord/1040700','','','','','','');",
   "goPostUrl('/recru-bord/1040701','','','','','','');",
